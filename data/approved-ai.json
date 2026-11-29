@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-29T03:46:35.761758+00:00",
+  "updated_at": "2026-11-29T13:28:14.554323+00:00",
   "tools": [
     {
       "name": "doola MCP",
@@ -635,7 +635,7 @@
       "published_at": "2026-11-26T13:06:26-08:00",
       "id": "ai-5c0576891fde8391",
       "found_at": "2026-11-27T15:11:15.476187+00:00",
-      "last_seen_at": "2026-11-29T03:46:35.761758+00:00",
+      "last_seen_at": "2026-11-29T13:28:14.554323+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Qidiruv va Tadqiqot",
@@ -698,7 +698,7 @@
       "published_at": "2026-11-22T05:31:17-08:00",
       "id": "ai-224397b5667fc00a",
       "found_at": "2026-11-28T16:56:05.200134+00:00",
-      "last_seen_at": "2026-11-29T03:46:35.761758+00:00",
+      "last_seen_at": "2026-11-29T13:28:14.554323+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Katta Til Modellari",
@@ -719,7 +719,7 @@
       "published_at": "2026-11-27T14:38:05-08:00",
       "id": "ai-77b283cb0e1207d6",
       "found_at": "2026-11-28T16:56:05.200134+00:00",
-      "last_seen_at": "2026-11-29T03:46:35.761758+00:00",
+      "last_seen_at": "2026-11-29T13:28:14.554323+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -740,7 +740,7 @@
       "published_at": "2026-11-24T17:21:56-08:00",
       "id": "ai-8e002b77acc3bc57",
       "found_at": "2026-11-28T16:56:05.200134+00:00",
-      "last_seen_at": "2026-11-29T03:46:35.761758+00:00",
+      "last_seen_at": "2026-11-29T13:28:14.554323+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dasturlash va Kod",
@@ -761,7 +761,7 @@
       "published_at": "2026-11-24T01:46:30-08:00",
       "id": "ai-d6c09bf28e0fcb35",
       "found_at": "2026-11-28T16:56:05.200134+00:00",
-      "last_seen_at": "2026-11-29T03:46:35.761758+00:00",
+      "last_seen_at": "2026-11-29T13:28:14.554323+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dasturlash va Kod",
@@ -769,6 +769,48 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "Check your gut against the internet, inside Claude Code",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "GLM-5.4",
+      "url": "https://producthunt.com/products/z-ai",
+      "description": "Z.ai's first loop transformer, built for coding",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-23T02:05:45-08:00",
+      "id": "ai-2693f273a2311a1f",
+      "found_at": "2026-11-29T13:28:14.554323+00:00",
+      "last_seen_at": "2026-11-29T13:28:14.554323+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dasturlash va Kod",
+      "approved_at": "2026-11-29T13:28:14.554323+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Z.ai's first loop transformer, built for coding",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "AdsGroom",
+      "url": "https://producthunt.com/products/adsgroom",
+      "description": "Launch Meta & Google Search Ads with AI",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-18T06:11:54-08:00",
+      "id": "ai-86ddcaf6c1c56718",
+      "found_at": "2026-11-29T13:28:14.554323+00:00",
+      "last_seen_at": "2026-11-29T13:28:14.554323+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Qidiruv va Tadqiqot",
+      "approved_at": "2026-11-29T13:28:14.554323+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Launch Meta & Google Search Ads with AI",
         "rule": "explicit-ai-function-v1"
       }
     }
