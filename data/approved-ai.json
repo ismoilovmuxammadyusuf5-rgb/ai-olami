@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-30T03:29:50.895328+00:00",
+  "updated_at": "2026-11-30T15:35:13.244742+00:00",
   "tools": [
     {
       "name": "doola MCP",
@@ -782,7 +782,7 @@
       "published_at": "2026-11-23T02:05:45-08:00",
       "id": "ai-2693f273a2311a1f",
       "found_at": "2026-11-29T13:28:14.554323+00:00",
-      "last_seen_at": "2026-11-30T03:29:50.895328+00:00",
+      "last_seen_at": "2026-11-30T15:35:13.244742+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dasturlash va Kod",
@@ -803,7 +803,7 @@
       "published_at": "2026-11-18T06:11:54-08:00",
       "id": "ai-86ddcaf6c1c56718",
       "found_at": "2026-11-29T13:28:14.554323+00:00",
-      "last_seen_at": "2026-11-30T03:29:50.895328+00:00",
+      "last_seen_at": "2026-11-30T15:35:13.244742+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Qidiruv va Tadqiqot",
@@ -811,6 +811,132 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "Launch Meta & Google Search Ads with AI",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Trophy 2.0",
+      "url": "https://producthunt.com/products/trophy-1-0",
+      "description": "AI lifecycle marketing agents for consumer apps",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-27T05:32:35-08:00",
+      "id": "ai-1153cecefc710a46",
+      "found_at": "2026-11-30T15:35:13.244742+00:00",
+      "last_seen_at": "2026-11-30T15:35:13.244742+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-11-30T15:35:13.244742+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "AI lifecycle marketing agents for consumer apps",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Adject 3.0",
+      "url": "https://producthunt.com/products/adject",
+      "description": "AI agent for product data, listings and visuals",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-29T07:47:37-08:00",
+      "id": "ai-31ffdeee2b3f067f",
+      "found_at": "2026-11-30T15:35:13.244742+00:00",
+      "last_seen_at": "2026-11-30T15:35:13.244742+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-11-30T15:35:13.244742+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "AI agent for product data, listings and visuals",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "fastn",
+      "url": "https://producthunt.com/products/fastn-ai",
+      "description": "AI agents build integrations your customers can customize",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-25T14:27:36-08:00",
+      "id": "ai-87c56e753a7f66d4",
+      "found_at": "2026-11-30T15:35:13.244742+00:00",
+      "last_seen_at": "2026-11-30T15:35:13.244742+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-11-30T15:35:13.244742+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "AI agents build integrations your customers can customize",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Fere AI 2.0",
+      "url": "https://producthunt.com/products/fere-ai",
+      "description": "Pick an AI agent, fund it, and it trades for you 24/7",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-25T15:29:23-08:00",
+      "id": "ai-90a811b9eaad76e0",
+      "found_at": "2026-11-30T15:35:13.244742+00:00",
+      "last_seen_at": "2026-11-30T15:35:13.244742+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-11-30T15:35:13.244742+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Pick an AI agent, fund it, and it trades for you 24/7",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "CadYam",
+      "url": "https://producthunt.com/products/cadyam",
+      "description": "Design homes, fashion, videos, and more with your AI agent",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-23T11:35:55-08:00",
+      "id": "ai-9f89020bce66c112",
+      "found_at": "2026-11-30T15:35:13.244742+00:00",
+      "last_seen_at": "2026-11-30T15:35:13.244742+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Video Generatsiya",
+      "approved_at": "2026-11-30T15:35:13.244742+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Design homes, fashion, videos, and more with your AI agent",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "not24get.me",
+      "url": "https://producthunt.com/products/not24get",
+      "description": "Now with stored page copies, dead-link checks and AI search",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-29T11:26:07-08:00",
+      "id": "ai-c75dbfd4bae60fb0",
+      "found_at": "2026-11-30T15:35:13.244742+00:00",
+      "last_seen_at": "2026-11-30T15:35:13.244742+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Qidiruv va Tadqiqot",
+      "approved_at": "2026-11-30T15:35:13.244742+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Now with stored page copies, dead-link checks and AI search",
         "rule": "explicit-ai-function-v1"
       }
     }
