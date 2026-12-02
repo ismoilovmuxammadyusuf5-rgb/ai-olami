@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-01T06:56:59.416685+00:00",
+  "updated_at": "2026-12-02T04:35:07.568922+00:00",
   "tools": [
     {
       "name": "doola MCP",
@@ -937,6 +937,258 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "Now with stored page copies, dead-link checks and AI search",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Excellent",
+      "url": "https://producthunt.com/products/excellent-for-mac",
+      "description": "Find and stop what your AI agents get wrong",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-23T19:54:22-08:00",
+      "id": "ai-26261b367b71b098",
+      "found_at": "2026-12-02T04:35:07.568922+00:00",
+      "last_seen_at": "2026-12-02T04:35:07.568922+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-02T04:35:07.568922+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Find and stop what your AI agents get wrong",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "keypaste",
+      "url": "https://producthunt.com/products/keypaste-2",
+      "description": "Passwords, keys and AI agent access in one file you own",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-19T08:50:26-08:00",
+      "id": "ai-33a5b69f92694cc6",
+      "found_at": "2026-12-02T04:35:07.568922+00:00",
+      "last_seen_at": "2026-12-02T04:35:07.568922+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-02T04:35:07.568922+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Passwords, keys and AI agent access in one file you own",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Inba : Slack for Agents & Humans",
+      "url": "https://producthunt.com/products/inba",
+      "description": "A group chat where your AI agents share context",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-30T14:58:20-08:00",
+      "id": "ai-4bf130982b2b8bec",
+      "found_at": "2026-12-02T04:35:07.568922+00:00",
+      "last_seen_at": "2026-12-02T04:35:07.568922+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Katta Til Modellari",
+      "approved_at": "2026-12-02T04:35:07.568922+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "A group chat where your AI agents share context",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "VideoGen ChatGPT Plugin",
+      "url": "https://producthunt.com/products/videogen",
+      "description": "Generate and edit videos in ChatGPT; ChatGPT video generator",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-25T13:03:59-08:00",
+      "id": "ai-55d9d0bfccec04bc",
+      "found_at": "2026-12-02T04:35:07.568922+00:00",
+      "last_seen_at": "2026-12-02T04:35:07.568922+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Video Generatsiya",
+      "approved_at": "2026-12-02T04:35:07.568922+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Generate and edit videos in ChatGPT; ChatGPT video generator",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "returnmd",
+      "url": "https://producthunt.com/products/returnmd",
+      "description": "See which AI agents visit your website & serve them markdown",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-19T03:55:55-08:00",
+      "id": "ai-6b8d4cbe21459e02",
+      "found_at": "2026-12-02T04:35:07.568922+00:00",
+      "last_seen_at": "2026-12-02T04:35:07.568922+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-02T04:35:07.568922+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "See which AI agents visit your website & serve them markdown",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Browser Layer",
+      "url": "https://producthunt.com/products/browser-layer",
+      "description": "A terminal browser for AI agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-30T09:02:45-08:00",
+      "id": "ai-70af99061a40c1fa",
+      "found_at": "2026-12-02T04:35:07.568922+00:00",
+      "last_seen_at": "2026-12-02T04:35:07.568922+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-02T04:35:07.568922+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "A terminal browser for AI agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Hexby.ai",
+      "url": "https://producthunt.com/products/hexby-ai",
+      "description": "Design directly in your codebase with your agents & team",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-24T21:40:03-08:00",
+      "id": "ai-87fc0af43c209af4",
+      "found_at": "2026-12-02T04:35:07.568922+00:00",
+      "last_seen_at": "2026-12-02T04:35:07.568922+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dizayn va 3D",
+      "approved_at": "2026-12-02T04:35:07.568922+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Design directly in your codebase with your agents & team",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "PromptFix 2.1",
+      "url": "https://producthunt.com/products/prompt-debugger-and-template-library",
+      "description": "Better AI answers in one click, now on iPhone",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-21T09:25:11-08:00",
+      "id": "ai-96db385e7001c3d0",
+      "found_at": "2026-12-02T04:35:07.568922+00:00",
+      "last_seen_at": "2026-12-02T04:35:07.568922+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Qidiruv va Tadqiqot",
+      "approved_at": "2026-12-02T04:35:07.568922+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Better AI answers in one click, now on iPhone",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "One",
+      "url": "https://producthunt.com/products/one-11",
+      "description": "The trust layer for AI agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-23T15:57:48-08:00",
+      "id": "ai-9998ee952fbc9600",
+      "found_at": "2026-12-02T04:35:07.568922+00:00",
+      "last_seen_at": "2026-12-02T04:35:07.568922+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-02T04:35:07.568922+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "The trust layer for AI agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Samva",
+      "url": "https://producthunt.com/products/samva",
+      "description": "Give your AI agent an inbox and a WhatsApp number",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-12T20:52:40-08:00",
+      "id": "ai-ba0d736a49a9e808",
+      "found_at": "2026-12-02T04:35:07.568922+00:00",
+      "last_seen_at": "2026-12-02T04:35:07.568922+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-02T04:35:07.568922+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Give your AI agent an inbox and a WhatsApp number",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "QuickVOC",
+      "url": "https://producthunt.com/products/quickvoc",
+      "description": "The CRM with an AI agent that answers, follows up and calls",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-25T18:15:58-08:00",
+      "id": "ai-dc3038c056d6e6b1",
+      "found_at": "2026-12-02T04:35:07.568922+00:00",
+      "last_seen_at": "2026-12-02T04:35:07.568922+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Qidiruv va Tadqiqot",
+      "approved_at": "2026-12-02T04:35:07.568922+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "The CRM with an AI agent that answers, follows up and calls",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Papaya",
+      "url": "https://producthunt.com/products/papaya-5",
+      "description": "Continuously improve the quality of your AI agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-27T14:38:26-08:00",
+      "id": "ai-ef507bf0f32541dd",
+      "found_at": "2026-12-02T04:35:07.568922+00:00",
+      "last_seen_at": "2026-12-02T04:35:07.568922+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-02T04:35:07.568922+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Continuously improve the quality of your AI agents",
         "rule": "explicit-ai-function-v1"
       }
     }
