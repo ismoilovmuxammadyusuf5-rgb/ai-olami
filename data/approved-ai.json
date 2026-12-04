@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04T06:00:21.517106+00:00",
+  "updated_at": "2026-12-04T14:57:39.254489+00:00",
   "tools": [
     {
       "name": "doola MCP",
@@ -370,6 +370,27 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "The long-term memory layer for AI agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "AI Mobile Testing",
+      "url": "https://producthunt.com/products/qa-tech",
+      "description": "QA agents test and verify your app before every release",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-01T06:45:19-08:00",
+      "id": "ai-259c4a197b21f2ee",
+      "found_at": "2026-11-26T12:44:56.061981+00:00",
+      "last_seen_at": "2026-12-04T14:57:39.254489+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-04T14:57:39.254489+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "QA agents test and verify your app before every release",
         "rule": "explicit-ai-function-v1"
       }
     },
@@ -1412,7 +1433,7 @@
       "published_at": "2026-11-26T04:56:24-08:00",
       "id": "ai-3a439b6aada2a9f3",
       "found_at": "2026-12-04T06:00:21.517106+00:00",
-      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
+      "last_seen_at": "2026-12-04T14:57:39.254489+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -1433,7 +1454,7 @@
       "published_at": "2026-12-01T18:01:16-08:00",
       "id": "ai-48961f5191916a04",
       "found_at": "2026-12-04T06:00:21.517106+00:00",
-      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
+      "last_seen_at": "2026-12-04T14:57:39.254489+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -1454,7 +1475,7 @@
       "published_at": "2026-12-02T08:13:38-08:00",
       "id": "ai-577f3d79dee1fff5",
       "found_at": "2026-12-04T06:00:21.517106+00:00",
-      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
+      "last_seen_at": "2026-12-04T14:57:39.254489+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Video Generatsiya",
@@ -1475,7 +1496,7 @@
       "published_at": "2026-11-20T18:07:31-08:00",
       "id": "ai-6ef8938f1e0a5b89",
       "found_at": "2026-12-04T06:00:21.517106+00:00",
-      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
+      "last_seen_at": "2026-12-04T14:57:39.254489+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -1517,7 +1538,7 @@
       "published_at": "2026-11-02T07:19:06-08:00",
       "id": "ai-77602a4e2b8a0a32",
       "found_at": "2026-12-04T06:00:21.517106+00:00",
-      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
+      "last_seen_at": "2026-12-04T14:57:39.254489+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Ovoz va Musiqa",
@@ -1588,6 +1609,237 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "Say it once on your phone, and every AI agent remembers",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "1send",
+      "url": "https://producthunt.com/products/1send",
+      "description": "Let your app, or your AI agent, send email in one call",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-03T14:13:06-08:00",
+      "id": "ai-030f45f0d603b9b1",
+      "found_at": "2026-12-04T14:57:39.254489+00:00",
+      "last_seen_at": "2026-12-04T14:57:39.254489+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-04T14:57:39.254489+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Let your app, or your AI agent, send email in one call",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Dots for ChatGPT Plus",
+      "url": "https://producthunt.com/products/dots-by-openai",
+      "description": "Your always-on AI agent now available on ChatGPT Plus",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-03T08:13:35-08:00",
+      "id": "ai-3c4fc399d5bad0b9",
+      "found_at": "2026-12-04T14:57:39.254489+00:00",
+      "last_seen_at": "2026-12-04T14:57:39.254489+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Katta Til Modellari",
+      "approved_at": "2026-12-04T14:57:39.254489+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Your always-on AI agent now available on ChatGPT Plus",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Google Search Console AI Insights",
+      "url": "https://producthunt.com/products/google",
+      "description": "Track your website's visibility in Google AI Search",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-02T09:19:13-08:00",
+      "id": "ai-44d18741cba12288",
+      "found_at": "2026-12-04T14:57:39.254489+00:00",
+      "last_seen_at": "2026-12-04T14:57:39.254489+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Qidiruv va Tadqiqot",
+      "approved_at": "2026-12-04T14:57:39.254489+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Track your website's visibility in Google AI Search",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Chrupio",
+      "url": "https://producthunt.com/products/chrupio",
+      "description": "Records Slack huddles, knows voices, runs on Claude Code",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-03T10:06:51-08:00",
+      "id": "ai-75d10d2a79f68b1a",
+      "found_at": "2026-12-04T14:57:39.254489+00:00",
+      "last_seen_at": "2026-12-04T14:57:39.254489+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dasturlash va Kod",
+      "approved_at": "2026-12-04T14:57:39.254489+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Records Slack huddles, knows voices, runs on Claude Code",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Zeniscan",
+      "url": "https://producthunt.com/products/zeniscan",
+      "description": "Accessibility risk scan & AI agent readiness, in 5 minutes",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-27T03:30:36-08:00",
+      "id": "ai-8307effb80b8aafc",
+      "found_at": "2026-12-04T14:57:39.254489+00:00",
+      "last_seen_at": "2026-12-04T14:57:39.254489+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-04T14:57:39.254489+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Accessibility risk scan & AI agent readiness, in 5 minutes",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Trotta Mail",
+      "url": "https://producthunt.com/products/trotta",
+      "description": "Email for AI agents, screened before they read it",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-03T10:54:33-08:00",
+      "id": "ai-8b17c04c6a8a55a1",
+      "found_at": "2026-12-04T14:57:39.254489+00:00",
+      "last_seen_at": "2026-12-04T14:57:39.254489+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-04T14:57:39.254489+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Email for AI agents, screened before they read it",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Thren",
+      "url": "https://producthunt.com/products/thren",
+      "description": "AI agents that reason over your team's real knowledge",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-03T05:26:14-08:00",
+      "id": "ai-aecf09874f665356",
+      "found_at": "2026-12-04T14:57:39.254489+00:00",
+      "last_seen_at": "2026-12-04T14:57:39.254489+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Qidiruv va Tadqiqot",
+      "approved_at": "2026-12-04T14:57:39.254489+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "AI agents that reason over your team's real knowledge",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "finerd split",
+      "url": "https://producthunt.com/products/finerd-split",
+      "description": "An AI agent for splitting expenses in your group chat",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-27T02:48:43-08:00",
+      "id": "ai-b32be22a0da9a534",
+      "found_at": "2026-12-04T14:57:39.254489+00:00",
+      "last_seen_at": "2026-12-04T14:57:39.254489+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Katta Til Modellari",
+      "approved_at": "2026-12-04T14:57:39.254489+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "An AI agent for splitting expenses in your group chat",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "NotchOne",
+      "url": "https://producthunt.com/products/notchone",
+      "description": "Claude Code and Codex, living in your notch",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-02T04:16:28-08:00",
+      "id": "ai-d4f14366d98af2db",
+      "found_at": "2026-12-04T14:57:39.254489+00:00",
+      "last_seen_at": "2026-12-04T14:57:39.254489+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dasturlash va Kod",
+      "approved_at": "2026-12-04T14:57:39.254489+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Claude Code and Codex, living in your notch",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Otari by Mozilla AI",
+      "url": "https://producthunt.com/products/mozilla-ai",
+      "description": "Every model and tool your agents need",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-07-02T06:33:06-07:00",
+      "id": "ai-d6f7792d98c216f3",
+      "found_at": "2026-12-04T14:57:39.254489+00:00",
+      "last_seen_at": "2026-12-04T14:57:39.254489+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-04T14:57:39.254489+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Every model and tool your agents need",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Propello",
+      "url": "https://producthunt.com/products/propello-2",
+      "description": "Build with Claude, Codex or Gemini. Launch apps for $8/mo.",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-03T23:39:28-08:00",
+      "id": "ai-fb4fd3c73b0148e4",
+      "found_at": "2026-12-04T14:57:39.254489+00:00",
+      "last_seen_at": "2026-12-04T14:57:39.254489+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Katta Til Modellari",
+      "approved_at": "2026-12-04T14:57:39.254489+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Build with Claude, Codex or Gemini. Launch apps for $8/mo.",
         "rule": "explicit-ai-function-v1"
       }
     }
