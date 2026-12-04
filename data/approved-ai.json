@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-03T05:08:13.384606+00:00",
+  "updated_at": "2026-12-04T06:00:21.517106+00:00",
   "tools": [
     {
       "name": "doola MCP",
@@ -1202,7 +1202,7 @@
       "published_at": "2026-11-27T04:33:05-08:00",
       "id": "ai-15e11e6fefefc2b9",
       "found_at": "2026-12-03T05:08:13.384606+00:00",
-      "last_seen_at": "2026-12-03T05:08:13.384606+00:00",
+      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dizayn va 3D",
@@ -1223,7 +1223,7 @@
       "published_at": "2026-12-01T17:25:36-08:00",
       "id": "ai-796cc2a2300e7fd6",
       "found_at": "2026-12-03T05:08:13.384606+00:00",
-      "last_seen_at": "2026-12-03T05:08:13.384606+00:00",
+      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dasturlash va Kod",
@@ -1286,7 +1286,7 @@
       "published_at": "2026-11-18T11:25:37-08:00",
       "id": "ai-a62fd236fc41eb49",
       "found_at": "2026-12-03T05:08:13.384606+00:00",
-      "last_seen_at": "2026-12-03T05:08:13.384606+00:00",
+      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Qidiruv va Tadqiqot",
@@ -1328,7 +1328,7 @@
       "published_at": "2026-12-01T17:51:30-08:00",
       "id": "ai-bb25db0a99b46a06",
       "found_at": "2026-12-03T05:08:13.384606+00:00",
-      "last_seen_at": "2026-12-03T05:08:13.384606+00:00",
+      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dasturlash va Kod",
@@ -1349,7 +1349,7 @@
       "published_at": "2026-11-23T03:40:53-08:00",
       "id": "ai-c52656ac4e979626",
       "found_at": "2026-12-03T05:08:13.384606+00:00",
-      "last_seen_at": "2026-12-03T05:08:13.384606+00:00",
+      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -1370,7 +1370,7 @@
       "published_at": "2026-11-30T13:17:08-08:00",
       "id": "ai-cb8c1b1c919dfd10",
       "found_at": "2026-12-03T05:08:13.384606+00:00",
-      "last_seen_at": "2026-12-03T05:08:13.384606+00:00",
+      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dasturlash va Kod",
@@ -1378,6 +1378,216 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "Access control for fleets of AI coding agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Orbit",
+      "url": "https://producthunt.com/products/orbit-413",
+      "description": "A cloud drive that streams files, for you and your AI agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-02T00:12:25-08:00",
+      "id": "ai-36b9cfb34c5278b6",
+      "found_at": "2026-12-04T06:00:21.517106+00:00",
+      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-04T06:00:21.517106+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "A cloud drive that streams files, for you and your AI agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Rook for Agent Assurance",
+      "url": "https://producthunt.com/products/lambdatest",
+      "description": "Test your AI agents across workflows, tools and actions",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-26T04:56:24-08:00",
+      "id": "ai-3a439b6aada2a9f3",
+      "found_at": "2026-12-04T06:00:21.517106+00:00",
+      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-04T06:00:21.517106+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Test your AI agents across workflows, tools and actions",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Backdrop",
+      "url": "https://producthunt.com/products/backdrop",
+      "description": "Create AI coworkers for any workflow",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-01T18:01:16-08:00",
+      "id": "ai-48961f5191916a04",
+      "found_at": "2026-12-04T06:00:21.517106+00:00",
+      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-04T06:00:21.517106+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Create AI coworkers for any workflow",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Dark Studio",
+      "url": "https://producthunt.com/products/dark-studio",
+      "description": "Turns AI agents into skilled video editors",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-02T08:13:38-08:00",
+      "id": "ai-577f3d79dee1fff5",
+      "found_at": "2026-12-04T06:00:21.517106+00:00",
+      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Video Generatsiya",
+      "approved_at": "2026-12-04T06:00:21.517106+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Turns AI agents into skilled video editors",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Wiro AI",
+      "url": "https://producthunt.com/products/wiro-ai",
+      "description": "AI agents with their own computer do the work you outsource",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-20T18:07:31-08:00",
+      "id": "ai-6ef8938f1e0a5b89",
+      "found_at": "2026-12-04T06:00:21.517106+00:00",
+      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-04T06:00:21.517106+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "AI agents with their own computer do the work you outsource",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "CreateOS Sandbox OSS",
+      "url": "https://producthunt.com/products/createos",
+      "description": "Open-source sandboxes for AI agents. Fast and secure.",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-01T07:12:25-08:00",
+      "id": "ai-768d4f29bab8a44d",
+      "found_at": "2026-12-04T06:00:21.517106+00:00",
+      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-04T06:00:21.517106+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Open-source sandboxes for AI agents. Fast and secure.",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "AltaSec",
+      "url": "https://producthunt.com/products/altasec",
+      "description": "Quality and security testing for AI chat and voice agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-02T07:19:06-08:00",
+      "id": "ai-77602a4e2b8a0a32",
+      "found_at": "2026-12-04T06:00:21.517106+00:00",
+      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Ovoz va Musiqa",
+      "approved_at": "2026-12-04T06:00:21.517106+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Quality and security testing for AI chat and voice agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "SocialTap",
+      "url": "https://producthunt.com/products/socialtap",
+      "description": "Social media data API for developers and AI agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-29T11:26:01-08:00",
+      "id": "ai-93d4fc0c9f6088d9",
+      "found_at": "2026-12-04T06:00:21.517106+00:00",
+      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-04T06:00:21.517106+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Social media data API for developers and AI agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "siliXon",
+      "url": "https://producthunt.com/products/silixon",
+      "description": "Design and order circuit boards from ChatGPT or Claude",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-02T07:54:39-08:00",
+      "id": "ai-b80c5a52ed471569",
+      "found_at": "2026-12-04T06:00:21.517106+00:00",
+      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dizayn va 3D",
+      "approved_at": "2026-12-04T06:00:21.517106+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Design and order circuit boards from ChatGPT or Claude",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Waku Agent",
+      "url": "https://producthunt.com/products/waku-one",
+      "description": "Say it once on your phone, and every AI agent remembers",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-02T12:23:15-08:00",
+      "id": "ai-e506f87d54bd4b3a",
+      "found_at": "2026-12-04T06:00:21.517106+00:00",
+      "last_seen_at": "2026-12-04T06:00:21.517106+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-04T06:00:21.517106+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Say it once on your phone, and every AI agent remembers",
         "rule": "explicit-ai-function-v1"
       }
     }
