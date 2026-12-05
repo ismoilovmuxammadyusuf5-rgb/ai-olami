@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "last_run_at": "2026-12-05T14:26:22.787540+00:00",
-  "last_success_at": "2026-12-05T14:26:22.787540+00:00",
+  "last_run_at": "2026-12-05T22:20:58.901468+00:00",
+  "last_success_at": "2026-12-05T22:20:58.901468+00:00",
   "overall_status": "ok",
   "sources": [
     {
@@ -26,7 +26,7 @@
   "counts": {
     "approved": 94,
     "pending": 227,
-    "rejected": 310,
+    "rejected": 311,
     "promotions_approved": 0
   },
   "promotion_checks": [
@@ -35,28 +35,28 @@
       "url": "https://openai.com/ads/customers/evernote",
       "status": "pending",
       "reason": "Rasmiy manbada nom, narx, shart va vaqt zonali aktiv muddatlarning to‘liq dalili yo‘q",
-      "checked_at": "2026-12-05T14:26:22.787540+00:00"
+      "checked_at": "2026-12-05T22:20:58.901468+00:00"
     },
     {
       "id": "promo-16a1a1dc486e496d",
       "url": "https://openai.com/index/dall-e-now-available-in-beta",
       "status": "pending",
       "reason": "Rasmiy manbada nom, narx, shart va vaqt zonali aktiv muddatlarning to‘liq dalili yo‘q",
-      "checked_at": "2026-12-05T14:26:22.787540+00:00"
+      "checked_at": "2026-12-05T22:20:58.901468+00:00"
     },
     {
       "id": "promo-3802aa15c4b6ae22",
       "url": "https://openai.com/index/expanding-ai-access-us-government",
       "status": "pending",
       "reason": "Rasmiy manbada nom, narx, shart va vaqt zonali aktiv muddatlarning to‘liq dalili yo‘q",
-      "checked_at": "2026-12-05T14:26:22.787540+00:00"
+      "checked_at": "2026-12-05T22:20:58.901468+00:00"
     },
     {
       "id": "promo-7dd96501f27b5a89",
       "url": "https://openai.com/index/expanding-ai-access-california-government",
       "status": "pending",
       "reason": "Rasmiy manbada nom, narx, shart va vaqt zonali aktiv muddatlarning to‘liq dalili yo‘q",
-      "checked_at": "2026-12-05T14:26:22.787540+00:00"
+      "checked_at": "2026-12-05T22:20:58.901468+00:00"
     }
   ],
   "policy": "AI: explicit source function; promotions: official dated structured Offer; no paid API"
