@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T05:06:05.520110+00:00",
+  "updated_at": "2026-12-08T16:48:56.902653+00:00",
   "tools": [
     {
       "name": "doola MCP",
@@ -2197,6 +2197,216 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "Create more human videos with help of an AI harness.",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "MagicOS by Magic Patterns",
+      "url": "https://producthunt.com/products/magicpatterns",
+      "description": "Claude Design alternative",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-07T13:22:37-08:00",
+      "id": "ai-11b2fcabcdc10e63",
+      "found_at": "2026-12-08T16:48:56.902653+00:00",
+      "last_seen_at": "2026-12-08T16:48:56.902653+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dizayn va 3D",
+      "approved_at": "2026-12-08T16:48:56.902653+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Claude Design alternative",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Evals by Agnost AI",
+      "url": "https://producthunt.com/products/agnost-ai",
+      "description": "Self-maintaining evals for your AI agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-07T02:34:10-08:00",
+      "id": "ai-1615aba9a0a6c1aa",
+      "found_at": "2026-12-08T16:48:56.902653+00:00",
+      "last_seen_at": "2026-12-08T16:48:56.902653+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-08T16:48:56.902653+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Self-maintaining evals for your AI agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Trigger.dev: Agent observability",
+      "url": "https://producthunt.com/products/trigger-dev",
+      "description": "See why your AI agent runs fail, then fix and replay them",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-07T12:39:20-08:00",
+      "id": "ai-1aebf69ba3f238ae",
+      "found_at": "2026-12-08T16:48:56.902653+00:00",
+      "last_seen_at": "2026-12-08T16:48:56.902653+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-08T16:48:56.902653+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "See why your AI agent runs fail, then fix and replay them",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Hestia",
+      "url": "https://producthunt.com/products/hestia",
+      "description": "A calm, encrypted to-do list your AI agents can use too",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-07T09:04:53-08:00",
+      "id": "ai-1e3031184bd879b1",
+      "found_at": "2026-12-08T16:48:56.902653+00:00",
+      "last_seen_at": "2026-12-08T16:48:56.902653+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-08T16:48:56.902653+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "A calm, encrypted to-do list your AI agents can use too",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Concourse",
+      "url": "https://producthunt.com/products/concourse-2",
+      "description": "Build proactive finance AI agents on your data",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-04T12:02:41-08:00",
+      "id": "ai-37f376dca9fb2f74",
+      "found_at": "2026-12-08T16:48:56.902653+00:00",
+      "last_seen_at": "2026-12-08T16:48:56.902653+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-08T16:48:56.902653+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Build proactive finance AI agents on your data",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Postatron",
+      "url": "https://producthunt.com/products/postatron",
+      "description": "Let your AI agent run your social media on 8 platforms",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-07T06:50:55-08:00",
+      "id": "ai-551651d595190448",
+      "found_at": "2026-12-08T16:48:56.902653+00:00",
+      "last_seen_at": "2026-12-08T16:48:56.902653+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-08T16:48:56.902653+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Let your AI agent run your social media on 8 platforms",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Buffy by Freebuff",
+      "url": "https://producthunt.com/products/freebuff-2",
+      "description": "Your 100% free, unlimited personal AI assistant",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-04T20:19:53-08:00",
+      "id": "ai-83029085a3dc6d24",
+      "found_at": "2026-12-08T16:48:56.902653+00:00",
+      "last_seen_at": "2026-12-08T16:48:56.902653+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-08T16:48:56.902653+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Your 100% free, unlimited personal AI assistant",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Reflex Workflows",
+      "url": "https://producthunt.com/products/reflex-5",
+      "description": "Build AI workflows into the software that runs your business",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-07T16:01:36-08:00",
+      "id": "ai-8dae77a74fcd80c5",
+      "found_at": "2026-12-08T16:48:56.902653+00:00",
+      "last_seen_at": "2026-12-08T16:48:56.902653+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dasturlash va Kod",
+      "approved_at": "2026-12-08T16:48:56.902653+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Build AI workflows into the software that runs your business",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Jolt",
+      "url": "https://producthunt.com/products/jolt-4",
+      "description": "A Mac terminal with on-device AI that watches your agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-07T06:26:07-08:00",
+      "id": "ai-9ca4bc2afb602b1f",
+      "found_at": "2026-12-08T16:48:56.902653+00:00",
+      "last_seen_at": "2026-12-08T16:48:56.902653+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-08T16:48:56.902653+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "A Mac terminal with on-device AI that watches your agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "OpenBorg",
+      "url": "https://producthunt.com/products/openborg",
+      "description": "Give each AI agent its own Linux desktop you can take over.",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-30T17:53:46-08:00",
+      "id": "ai-e9810663de32bba9",
+      "found_at": "2026-12-08T16:48:56.902653+00:00",
+      "last_seen_at": "2026-12-08T16:48:56.902653+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-08T16:48:56.902653+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Give each AI agent its own Linux desktop you can take over.",
         "rule": "explicit-ai-function-v1"
       }
     }
