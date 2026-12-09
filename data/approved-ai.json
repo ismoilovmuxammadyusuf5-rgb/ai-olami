@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-09T02:42:00.760193+00:00",
+  "updated_at": "2026-12-09T16:55:14.540569+00:00",
   "tools": [
     {
       "name": "doola MCP",
@@ -185,23 +185,23 @@
       }
     },
     {
-      "name": "Canva MCP",
+      "name": "Cora by Canva",
       "url": "https://producthunt.com/products/canva",
-      "description": "Turn any AI agent into a creative powerhouse",
+      "description": "Canva's AI agent that builds whole projects, fully editable",
       "source": "Product Hunt",
       "source_url": "https://www.producthunt.com/feed",
       "categories": [],
-      "published_at": "2026-11-24T07:05:09-08:00",
+      "published_at": "2026-12-08T13:09:47-08:00",
       "id": "ai-5e59bec9af5dde69",
       "found_at": "2026-11-25T08:44:28.919946+00:00",
-      "last_seen_at": "2026-11-26T22:24:08.059112+00:00",
+      "last_seen_at": "2026-12-09T16:55:14.540569+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
       "approved_at": "2026-11-25T08:44:28.919946+00:00",
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
-        "excerpt": "Turn any AI agent into a creative powerhouse",
+        "excerpt": "Canva's AI agent that builds whole projects, fully editable",
         "rule": "explicit-ai-function-v1"
       }
     },
@@ -2399,7 +2399,7 @@
       "published_at": "2026-12-07T00:56:22-08:00",
       "id": "ai-ec5b20c60f7085e9",
       "found_at": "2026-12-08T16:48:56.902653+00:00",
-      "last_seen_at": "2026-12-09T02:42:00.760193+00:00",
+      "last_seen_at": "2026-12-09T16:55:14.540569+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -2491,6 +2491,195 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "Chat with AI agents & people in group chats, channels + DMs",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Invenio",
+      "url": "https://producthunt.com/products/invenio",
+      "description": "Offline AI search for videos, photos & faces on Mac",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-08T06:18:20-08:00",
+      "id": "ai-08a3848387c8d637",
+      "found_at": "2026-12-09T16:55:14.540569+00:00",
+      "last_seen_at": "2026-12-09T16:55:14.540569+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Video Generatsiya",
+      "approved_at": "2026-12-09T16:55:14.540569+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Offline AI search for videos, photos & faces on Mac",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "AirAss",
+      "url": "https://producthunt.com/products/airass",
+      "description": "An AI in your AirPods that whispers the answer mid-call",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-08T02:21:43-08:00",
+      "id": "ai-2a595dff8dca7c33",
+      "found_at": "2026-12-09T16:55:14.540569+00:00",
+      "last_seen_at": "2026-12-09T16:55:14.540569+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Qidiruv va Tadqiqot",
+      "approved_at": "2026-12-09T16:55:14.540569+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "An AI in your AirPods that whispers the answer mid-call",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "agent-bridge",
+      "url": "https://producthunt.com/products/agent-bridge-3",
+      "description": "Let your AI coding agent use all your computers",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-07T09:20:39-08:00",
+      "id": "ai-2ab39c9c47e32160",
+      "found_at": "2026-12-09T16:55:14.540569+00:00",
+      "last_seen_at": "2026-12-09T16:55:14.540569+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dasturlash va Kod",
+      "approved_at": "2026-12-09T16:55:14.540569+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Let your AI coding agent use all your computers",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Whalesync Workflows",
+      "url": "https://producthunt.com/products/whalesync",
+      "description": "Your AI agent builds automations. Whalesync runs them.",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-30T09:25:42-08:00",
+      "id": "ai-4e2277f28744fe33",
+      "found_at": "2026-12-09T16:55:14.540569+00:00",
+      "last_seen_at": "2026-12-09T16:55:14.540569+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-09T16:55:14.540569+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Your AI agent builds automations. Whalesync runs them.",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Switch AI",
+      "url": "https://producthunt.com/products/switch-11",
+      "description": "Your AI agents are now teammates in Slack or Teams",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-09T11:28:51-08:00",
+      "id": "ai-61ed7810834b1608",
+      "found_at": "2026-12-09T16:55:14.540569+00:00",
+      "last_seen_at": "2026-12-09T16:55:14.540569+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-09T16:55:14.540569+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Your AI agents are now teammates in Slack or Teams",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Vevos",
+      "url": "https://producthunt.com/products/vevos-ai",
+      "description": "Give your AI agents a playbook, and proof they followed it",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-03T05:42:40-08:00",
+      "id": "ai-8e25cb01c1d6983c",
+      "found_at": "2026-12-09T16:55:14.540569+00:00",
+      "last_seen_at": "2026-12-09T16:55:14.540569+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-09T16:55:14.540569+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Give your AI agents a playbook, and proof they followed it",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "FluidCut",
+      "url": "https://producthunt.com/products/fluidcut",
+      "description": "Edit video from inside Claude with plain words",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-10-30T09:15:01-07:00",
+      "id": "ai-dc549f6205d2f176",
+      "found_at": "2026-12-09T16:55:14.540569+00:00",
+      "last_seen_at": "2026-12-09T16:55:14.540569+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Video Generatsiya",
+      "approved_at": "2026-12-09T16:55:14.540569+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Edit video from inside Claude with plain words",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "kitvas",
+      "url": "https://producthunt.com/products/kitvas",
+      "description": "Prototype screens from your own design system in Claude Code",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-29T09:28:23-08:00",
+      "id": "ai-f3590e1c944e3cb4",
+      "found_at": "2026-12-09T16:55:14.540569+00:00",
+      "last_seen_at": "2026-12-09T16:55:14.540569+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dasturlash va Kod",
+      "approved_at": "2026-12-09T16:55:14.540569+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Prototype screens from your own design system in Claude Code",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Amnify",
+      "url": "https://producthunt.com/products/amnify",
+      "description": "AI agents that find security issues and fix them via PRs",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-06T02:09:33-08:00",
+      "id": "ai-f75bcba8145653f3",
+      "found_at": "2026-12-09T16:55:14.540569+00:00",
+      "last_seen_at": "2026-12-09T16:55:14.540569+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-09T16:55:14.540569+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "AI agents that find security issues and fix them via PRs",
         "rule": "explicit-ai-function-v1"
       }
     }
