@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T06:55:18.515343+00:00",
+  "updated_at": "2026-12-11T00:16:43.519102+00:00",
   "tools": [
     {
       "name": "doola MCP",
@@ -2525,7 +2525,7 @@
       "published_at": "2026-12-08T02:21:43-08:00",
       "id": "ai-2a595dff8dca7c33",
       "found_at": "2026-12-09T16:55:14.540569+00:00",
-      "last_seen_at": "2026-12-10T06:55:18.515343+00:00",
+      "last_seen_at": "2026-12-11T00:16:43.519102+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Qidiruv va Tadqiqot",
@@ -2588,7 +2588,7 @@
       "published_at": "2026-11-09T11:28:51-08:00",
       "id": "ai-61ed7810834b1608",
       "found_at": "2026-12-09T16:55:14.540569+00:00",
-      "last_seen_at": "2026-12-10T06:55:18.515343+00:00",
+      "last_seen_at": "2026-12-11T00:16:43.519102+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -2651,7 +2651,7 @@
       "published_at": "2026-11-29T09:28:23-08:00",
       "id": "ai-f3590e1c944e3cb4",
       "found_at": "2026-12-09T16:55:14.540569+00:00",
-      "last_seen_at": "2026-12-10T06:55:18.515343+00:00",
+      "last_seen_at": "2026-12-11T00:16:43.519102+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dasturlash va Kod",
@@ -2680,6 +2680,153 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "AI agents that find security issues and fix them via PRs",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Crew Chief",
+      "url": "https://producthunt.com/products/crew-chief-2",
+      "description": "Claude Code as a manager that picks the best model per task",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-08T23:11:37-08:00",
+      "id": "ai-088d9b428493d823",
+      "found_at": "2026-12-11T00:16:43.519102+00:00",
+      "last_seen_at": "2026-12-11T00:16:43.519102+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dasturlash va Kod",
+      "approved_at": "2026-12-11T00:16:43.519102+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Claude Code as a manager that picks the best model per task",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Laminary",
+      "url": "https://producthunt.com/products/laminary",
+      "description": "Each team's AI sees pending, in progress, and complete code",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-09T06:08:48-08:00",
+      "id": "ai-08a45cc252a54ad4",
+      "found_at": "2026-12-11T00:16:43.519102+00:00",
+      "last_seen_at": "2026-12-11T00:16:43.519102+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dasturlash va Kod",
+      "approved_at": "2026-12-11T00:16:43.519102+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Each team's AI sees pending, in progress, and complete code",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "baton",
+      "url": "https://producthunt.com/products/baton-10",
+      "description": "Keep coding when one Claude subscription runs out",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-09T06:33:37-08:00",
+      "id": "ai-2212b5cca8b54ce0",
+      "found_at": "2026-12-11T00:16:43.519102+00:00",
+      "last_seen_at": "2026-12-11T00:16:43.519102+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dasturlash va Kod",
+      "approved_at": "2026-12-11T00:16:43.519102+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Keep coding when one Claude subscription runs out",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Dotmail by OpenAI",
+      "url": "https://producthunt.com/products/openai",
+      "description": "Give your ChatGPT agent its own email address",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-09T02:31:35-08:00",
+      "id": "ai-24131615e23e1d71",
+      "found_at": "2026-12-11T00:16:43.519102+00:00",
+      "last_seen_at": "2026-12-11T00:16:43.519102+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Katta Til Modellari",
+      "approved_at": "2026-12-11T00:16:43.519102+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Give your ChatGPT agent its own email address",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Gemini Minis",
+      "url": "https://producthunt.com/products/g-suite-2",
+      "description": "An agent model built for privacy and teamwork",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-09T09:41:08-08:00",
+      "id": "ai-6a0409b810a48237",
+      "found_at": "2026-12-11T00:16:43.519102+00:00",
+      "last_seen_at": "2026-12-11T00:16:43.519102+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Katta Til Modellari",
+      "approved_at": "2026-12-11T00:16:43.519102+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "An agent model built for privacy and teamwork",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "AI Search Console by Writesonic",
+      "url": "https://producthunt.com/products/writesonic-2",
+      "description": "Search Console for ChatGPT: from mention to conversion",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-09T22:01:27-08:00",
+      "id": "ai-8b6beb3545f3cb9a",
+      "found_at": "2026-12-11T00:16:43.519102+00:00",
+      "last_seen_at": "2026-12-11T00:16:43.519102+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Qidiruv va Tadqiqot",
+      "approved_at": "2026-12-11T00:16:43.519102+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Search Console for ChatGPT: from mention to conversion",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "camelRun by camelAI",
+      "url": "https://producthunt.com/products/camelai",
+      "description": "Spin up reliable AI agents fast. Any model. $0 when idle.",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-09T13:47:37-08:00",
+      "id": "ai-efddd0fe36b97dca",
+      "found_at": "2026-12-11T00:16:43.519102+00:00",
+      "last_seen_at": "2026-12-11T00:16:43.519102+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-11T00:16:43.519102+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Spin up reliable AI agents fast. Any model. $0 when idle.",
         "rule": "explicit-ai-function-v1"
       }
     }
