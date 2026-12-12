@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T15:26:11.164931+00:00",
+  "updated_at": "2026-12-12T08:15:21.736111+00:00",
   "candidates": [
     {
       "name": "Sharing AI progress in mathematics",
@@ -44,7 +44,7 @@
       "published_at": "Tue, 03 Nov 2026 00:00:00 GMT",
       "id": "ai-019edb616369c332",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -60,7 +60,7 @@
       "published_at": "Mon, 09 Nov 2026 08:00:00 GMT",
       "id": "ai-02e9abf47eaf3fa0",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -149,7 +149,7 @@
       "published_at": "Mon, 02 Nov 2026 18:00:00 GMT",
       "id": "ai-0d297090385ad5a7",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -165,7 +165,7 @@
       "published_at": "Tue, 17 Nov 2026 00:00:00 GMT",
       "id": "ai-0e7f690aa4ff229b",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -181,7 +181,7 @@
       "published_at": "Tue, 10 Nov 2026 12:00:00 GMT",
       "id": "ai-0f0020abcf733229",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -197,7 +197,7 @@
       "published_at": "Thu, 29 Oct 2026 09:00:00 GMT",
       "id": "ai-0f01adb2acab0a67",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -226,7 +226,7 @@
       "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
       "id": "ai-10878202550bbbf9",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -242,7 +242,7 @@
       "published_at": "Mon, 23 Nov 2026 08:00:00 GMT",
       "id": "ai-1259b534687dd8b3",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -271,7 +271,7 @@
       "published_at": "Thu, 05 Nov 2026 09:00:00 GMT",
       "id": "ai-14e90e72d3401ddf",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -285,7 +285,7 @@
       "published_at": "Wed, 28 Oct 2026 19:40:49 GMT",
       "id": "ai-16681fd606d5f699",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -345,12 +345,12 @@
       "published_at": "Thu, 19 Nov 2026 00:00:00 GMT",
       "id": "ai-17b7a2b39f098895",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
     {
-      "name": "The Silent Consensus",
+      "name": "The silent consensus",
       "url": "https://openai.com/index/the-silent-consensus",
       "description": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
       "source": "OpenAI",
@@ -361,7 +361,7 @@
       "published_at": "Wed, 18 Nov 2026 10:00:00 GMT",
       "id": "ai-184d931227f2504d",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -377,7 +377,7 @@
       "published_at": "Sun, 22 Nov 2026 00:00:00 GMT",
       "id": "ai-1a10f1676d46fc01",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -393,7 +393,7 @@
       "published_at": "Fri, 23 Oct 2026 00:00:00 GMT",
       "id": "ai-1a543055a02f9816",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -409,7 +409,7 @@
       "published_at": "Wed, 04 Nov 2026 14:30:00 GMT",
       "id": "ai-1be4fdd8e6ca80f0",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -455,7 +455,7 @@
       "published_at": "Tue, 27 Oct 2026 15:00:00 GMT",
       "id": "ai-1e3ebf94e41ebe19",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -504,7 +504,7 @@
       "published_at": "Mon, 16 Nov 2026 06:00:00 GMT",
       "id": "ai-21b4758ab52123ac",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "AI vazifasini tasdiqlovchi tavsif yetishmaydi"
     },
@@ -520,7 +520,7 @@
       "published_at": "Mon, 16 Nov 2026 06:00:00 GMT",
       "id": "ai-21e886491b30cfff",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -536,7 +536,7 @@
       "published_at": "Tue, 03 Nov 2026 12:00:00 GMT",
       "id": "ai-25493a43cba550c7",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -566,7 +566,7 @@
       "published_at": "Thu, 05 Nov 2026 02:00:00 GMT",
       "id": "ai-25fa4dd18ec78a48",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -582,7 +582,7 @@
       "published_at": "Mon, 26 Oct 2026 10:00:00 GMT",
       "id": "ai-27334100e818b985",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -598,7 +598,7 @@
       "published_at": "Mon, 02 Nov 2026 15:30:00 GMT",
       "id": "ai-277870ffc8d71544",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -630,7 +630,7 @@
       "published_at": "Wed, 04 Nov 2026 00:00:00 GMT",
       "id": "ai-295354ff422b0d4d",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -680,7 +680,7 @@
       "published_at": "Thu, 05 Nov 2026 00:45:15 GMT",
       "id": "ai-2d1d326185a62641",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -696,7 +696,7 @@
       "published_at": "Mon, 16 Nov 2026 17:00:00 GMT",
       "id": "ai-2d7a5d6b20fff3cd",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -710,7 +710,7 @@
       "published_at": "Mon, 09 Nov 2026 08:00:00 GMT",
       "id": "ai-2e34e84f0999c607",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -746,7 +746,7 @@
       "published_at": "Sun, 15 Nov 2026 22:00:01 GMT",
       "id": "ai-2e8f421d2ee2a3df",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -791,7 +791,7 @@
       "published_at": "Tue, 17 Nov 2026 08:00:00 GMT",
       "id": "ai-3047d7657748ea76",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -823,7 +823,7 @@
       "published_at": "Sun, 15 Nov 2026 22:00:00 GMT",
       "id": "ai-33b95c2112c46efd",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -837,7 +837,7 @@
       "published_at": "Tue, 03 Nov 2026 08:00:00 GMT",
       "id": "ai-34e7d62615202d0d",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -851,7 +851,7 @@
       "published_at": "Thu, 12 Nov 2026 00:00:00 GMT",
       "id": "ai-35bcc4b3dafe10f2",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -867,7 +867,7 @@
       "published_at": "Mon, 26 Oct 2026 18:00:00 GMT",
       "id": "ai-35e334c198740f74",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -883,7 +883,7 @@
       "published_at": "Tue, 10 Nov 2026 00:00:00 GMT",
       "id": "ai-37e4452e64c861cf",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -911,7 +911,7 @@
       "published_at": "Wed, 21 Oct 2026 17:00:00 GMT",
       "id": "ai-39cad894cdd240fb",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -927,7 +927,7 @@
       "published_at": "Tue, 17 Nov 2026 00:00:00 GMT",
       "id": "ai-3b3be741a87f5e21",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -943,7 +943,7 @@
       "published_at": "Fri, 23 Oct 2026 00:00:00 GMT",
       "id": "ai-3b5a2a6a27ab5490",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1001,7 +1001,7 @@
       "published_at": "Mon, 16 Nov 2026 00:00:00 GMT",
       "id": "ai-3d4aeac88b69acfa",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -1052,7 +1052,7 @@
       "published_at": "Wed, 21 Oct 2026 21:00:00 GMT",
       "id": "ai-3f1a11956436b167",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -1082,7 +1082,7 @@
       "published_at": "Mon, 02 Nov 2026 00:00:00 GMT",
       "id": "ai-4094d4340f9e66f9",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1146,7 +1146,7 @@
       "published_at": "Thu, 12 Nov 2026 09:30:00 GMT",
       "id": "ai-4922ca6fb0dd9299",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -1249,7 +1249,7 @@
       "published_at": "Wed, 18 Nov 2026 08:00:00 GMT",
       "id": "ai-53d809d7420a3923",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1263,7 +1263,7 @@
       "published_at": "Wed, 11 Nov 2026 00:00:00 GMT",
       "id": "ai-55ff14dc4213127d",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1293,7 +1293,7 @@
       "published_at": "Fri, 30 Oct 2026 00:00:00 GMT",
       "id": "ai-574dbaf7fc8731e4",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1325,7 +1325,7 @@
       "published_at": "Wed, 18 Nov 2026 08:00:00 GMT",
       "id": "ai-58da586369f33999",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1341,7 +1341,7 @@
       "published_at": "Mon, 02 Nov 2026 09:00:00 GMT",
       "id": "ai-5a014341bc3fc0f1",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1400,7 +1400,7 @@
       "published_at": "Mon, 02 Nov 2026 15:00:00 GMT",
       "id": "ai-5d33ed0c66ace544",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -1416,7 +1416,7 @@
       "published_at": "Fri, 06 Nov 2026 00:00:00 GMT",
       "id": "ai-5f721228af3682c2",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1448,7 +1448,7 @@
       "published_at": "Mon, 16 Nov 2026 00:00:00 GMT",
       "id": "ai-60f3c7381bc61eae",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1464,7 +1464,7 @@
       "published_at": "Thu, 05 Nov 2026 17:00:00 GMT",
       "id": "ai-616c68177b707eae",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1509,7 +1509,7 @@
       "published_at": "Thu, 22 Oct 2026 06:00:00 GMT",
       "id": "ai-6400feb681472530",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -1525,7 +1525,7 @@
       "published_at": "Wed, 21 Oct 2026 04:50:00 GMT",
       "id": "ai-64ddfb139fec8a1c",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1555,7 +1555,7 @@
       "published_at": "Thu, 12 Nov 2026 00:00:00 GMT",
       "id": "ai-65b96c238445cded",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1594,7 +1594,7 @@
       "published_at": "Thu, 12 Nov 2026 20:00:00 GMT",
       "id": "ai-67672a694e389b29",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -1623,7 +1623,7 @@
       "published_at": "Wed, 18 Nov 2026 08:00:00 GMT",
       "id": "ai-67952d9a918d2536",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -1672,7 +1672,7 @@
       "published_at": "Wed, 18 Nov 2026 00:00:00 GMT",
       "id": "ai-68ddb817fe4001c0",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1717,7 +1717,7 @@
       "published_at": "Tue, 10 Nov 2026 09:00:00 GMT",
       "id": "ai-69d4d9d74efa0162",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1779,7 +1779,7 @@
       "published_at": "Wed, 28 Oct 2026 09:30:00 GMT",
       "id": "ai-709cc8e2bd467b79",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1826,7 +1826,7 @@
       "published_at": "Mon, 26 Oct 2026 07:00:00 GMT",
       "id": "ai-742d30efdc4090c1",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -1860,7 +1860,7 @@
       "published_at": "Fri, 20 Nov 2026 10:00:00 GMT",
       "id": "ai-7ad44f990f0c53ef",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -1890,7 +1890,7 @@
       "published_at": "Fri, 13 Nov 2026 15:00:00 GMT",
       "id": "ai-7d4d71d056da0286",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1906,7 +1906,7 @@
       "published_at": "Mon, 26 Oct 2026 13:45:00 GMT",
       "id": "ai-7d972df501d01ba1",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1920,7 +1920,7 @@
       "published_at": "Mon, 26 Oct 2026 07:00:00 GMT",
       "id": "ai-7e73eebe3e909303",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -1934,7 +1934,7 @@
       "published_at": "Mon, 09 Nov 2026 00:00:00 GMT",
       "id": "ai-81209450b91a7acb",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1961,7 +1961,7 @@
       "published_at": "Fri, 20 Nov 2026 00:00:00 GMT",
       "id": "ai-8145fefb47ff1ca9",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -1977,7 +1977,7 @@
       "published_at": "Thu, 19 Nov 2026 00:00:00 GMT",
       "id": "ai-82fe289fe466dcc1",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -1993,7 +1993,7 @@
       "published_at": "Fri, 30 Oct 2026 09:30:00 GMT",
       "id": "ai-84abd1857de5dfd9",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2023,7 +2023,7 @@
       "published_at": "Thu, 29 Oct 2026 00:00:00 GMT",
       "id": "ai-85f94c0fe8f02a81",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2070,7 +2070,7 @@
       "published_at": "Thu, 22 Oct 2026 19:00:00 GMT",
       "id": "ai-891b7e0bbf66f86d",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -2116,7 +2116,7 @@
       "published_at": "Mon, 26 Oct 2026 14:30:00 GMT",
       "id": "ai-8eb6001a836a6e50",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -2146,7 +2146,7 @@
       "published_at": "Tue, 17 Nov 2026 17:45:00 GMT",
       "id": "ai-8f6af8c44a4a1bfb",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2160,7 +2160,7 @@
       "published_at": "Tue, 10 Nov 2026 08:00:00 GMT",
       "id": "ai-9092d5eb66f29547",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -2192,7 +2192,7 @@
       "published_at": "Thu, 19 Nov 2026 08:00:00 GMT",
       "id": "ai-9342dbf934e428aa",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2208,7 +2208,7 @@
       "published_at": "Thu, 29 Oct 2026 17:00:00 GMT",
       "id": "ai-9349f418e7bc7ab4",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2224,7 +2224,7 @@
       "published_at": "Mon, 02 Nov 2026 00:00:00 GMT",
       "id": "ai-945f879ef3a469b4",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2296,7 +2296,7 @@
       "published_at": "Mon, 09 Nov 2026 13:00:00 GMT",
       "id": "ai-952d2516af2e9054",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -2312,7 +2312,7 @@
       "published_at": "Wed, 21 Oct 2026 12:00:00 GMT",
       "id": "ai-95dedf578de78f3e",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2355,7 +2355,7 @@
       "published_at": "Wed, 04 Nov 2026 00:00:00 GMT",
       "id": "ai-981785a01550309d",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2371,7 +2371,7 @@
       "published_at": "Tue, 10 Nov 2026 10:00:00 GMT",
       "id": "ai-991ad48e8559b2fe",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2400,7 +2400,7 @@
       "published_at": "Wed, 18 Nov 2026 06:00:00 GMT",
       "id": "ai-99be0c0a7e074380",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2478,7 +2478,7 @@
       "published_at": "Mon, 16 Nov 2026 08:00:00 GMT",
       "id": "ai-9fe6d2ae73e55f52",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -2510,7 +2510,7 @@
       "published_at": "Fri, 06 Nov 2026 08:00:00 GMT",
       "id": "ai-a0a44ed09dc9a108",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2526,7 +2526,7 @@
       "published_at": "Wed, 18 Nov 2026 00:00:00 GMT",
       "id": "ai-a1de396d3910fa2e",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2572,7 +2572,7 @@
       "published_at": "Wed, 04 Nov 2026 07:00:00 GMT",
       "id": "ai-a3433e936d2c04bf",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2597,7 +2597,7 @@
       "published_at": "Wed, 28 Oct 2026 13:15:00 GMT",
       "id": "ai-a395c7da350b5086",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2629,7 +2629,7 @@
       "published_at": "Fri, 30 Oct 2026 09:00:00 GMT",
       "id": "ai-a86d24c59c826150",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2645,7 +2645,7 @@
       "published_at": "Thu, 19 Nov 2026 00:00:00 GMT",
       "id": "ai-a890a236270cc5e3",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -2691,7 +2691,7 @@
       "published_at": "Thu, 05 Nov 2026 00:00:00 GMT",
       "id": "ai-a8e215d1c3fca63a",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2705,7 +2705,7 @@
       "published_at": "Fri, 13 Nov 2026 08:00:00 GMT",
       "id": "ai-a99dfdd20d85acbb",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -2721,7 +2721,7 @@
       "published_at": "Mon, 26 Oct 2026 22:00:00 GMT",
       "id": "ai-a9c488820a62ac4a",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2753,7 +2753,7 @@
       "published_at": "Wed, 11 Nov 2026 08:00:00 GMT",
       "id": "ai-ac94b61a25ade5ed",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2789,7 +2789,7 @@
       "published_at": "Mon, 23 Nov 2026 21:20:00 GMT",
       "id": "ai-b0689cf87ab570a4",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -2805,7 +2805,7 @@
       "published_at": "Wed, 21 Oct 2026 13:00:00 GMT",
       "id": "ai-b1215e1aefc04c61",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2821,7 +2821,7 @@
       "published_at": "Tue, 17 Nov 2026 00:00:00 GMT",
       "id": "ai-b43ef08ac3ed4f7a",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2896,7 +2896,7 @@
       "published_at": "Mon, 16 Nov 2026 09:30:00 GMT",
       "id": "ai-b82b64ef90f76e66",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -2912,7 +2912,7 @@
       "published_at": "Thu, 12 Nov 2026 12:00:00 GMT",
       "id": "ai-b9840fd67063a36a",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -2952,7 +2952,7 @@
       "published_at": "Thu, 05 Nov 2026 20:00:00 GMT",
       "id": "ai-bbd492caba72ca54",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -2968,7 +2968,7 @@
       "published_at": "Mon, 02 Nov 2026 18:00:00 GMT",
       "id": "ai-bca108e4c77bd86b",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -3002,7 +3002,7 @@
       "published_at": "Fri, 20 Nov 2026 00:00:00 GMT",
       "id": "ai-c1a2af93db54bfcf",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -3018,7 +3018,7 @@
       "published_at": "Tue, 27 Oct 2026 07:00:00 GMT",
       "id": "ai-c417f8e3d39d0b89",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -3032,7 +3032,7 @@
       "published_at": "Tue, 27 Oct 2026 00:00:00 GMT",
       "id": "ai-c44dc9ed271ff418",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -3062,7 +3062,7 @@
       "published_at": "Mon, 09 Nov 2026 19:00:00 GMT",
       "id": "ai-caa9073cefb43725",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -3101,7 +3101,7 @@
       "published_at": "Thu, 12 Nov 2026 00:00:00 GMT",
       "id": "ai-d7c1da8cb7dc41da",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -3126,7 +3126,7 @@
       "published_at": "Mon, 16 Nov 2026 12:00:00 GMT",
       "id": "ai-d91fd06de7b8771e",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -3140,7 +3140,7 @@
       "published_at": "Thu, 29 Oct 2026 07:00:00 GMT",
       "id": "ai-d948735545c20cf3",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -3186,7 +3186,7 @@
       "published_at": "Thu, 19 Nov 2026 00:00:00 GMT",
       "id": "ai-da30645137037f00",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -3214,7 +3214,7 @@
       "published_at": "Thu, 05 Nov 2026 08:00:00 GMT",
       "id": "ai-db9792e954d44701",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -3247,7 +3247,7 @@
       "published_at": "Mon, 16 Nov 2026 17:00:00 GMT",
       "id": "ai-dd659f011024f04f",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -3263,7 +3263,7 @@
       "published_at": "Wed, 21 Oct 2026 07:00:00 GMT",
       "id": "ai-de9db6f384cbc788",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -3295,7 +3295,7 @@
       "published_at": "Wed, 28 Oct 2026 10:00:00 GMT",
       "id": "ai-e2ed7680c50ae3f0",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -3367,7 +3367,7 @@
       "published_at": "Thu, 22 Oct 2026 00:00:00 GMT",
       "id": "ai-eda525050cea8fce",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -3396,7 +3396,7 @@
       "published_at": "Fri, 23 Oct 2026 17:00:00 GMT",
       "id": "ai-ee4c22366ef7e7ab",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -3489,7 +3489,7 @@
       "published_at": "Tue, 10 Nov 2026 07:00:00 GMT",
       "id": "ai-f3fc54cd1d78c100",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -3521,7 +3521,7 @@
       "published_at": "Fri, 23 Oct 2026 10:00:00 GMT",
       "id": "ai-f8c156dba7886826",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -3551,7 +3551,7 @@
       "published_at": "Wed, 04 Nov 2026 08:00:00 GMT",
       "id": "ai-fbaa86a829ad59fd",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -3565,7 +3565,7 @@
       "published_at": "Tue, 03 Nov 2026 08:00:00 GMT",
       "id": "ai-fc87a45dcfbf03d4",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -3581,7 +3581,7 @@
       "published_at": "Mon, 16 Nov 2026 09:00:00 GMT",
       "id": "ai-ff7833693fa2a067",
       "found_at": "2026-11-24T15:18:46.858453+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -3890,7 +3890,7 @@
       "published_at": "Tue, 24 Nov 2026 11:00:00 GMT",
       "id": "ai-7758c04a629331bf",
       "found_at": "2026-11-25T08:44:28.919946+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -3918,7 +3918,7 @@
       "published_at": "Tue, 24 Nov 2026 00:00:00 GMT",
       "id": "ai-7e14b56be6744308",
       "found_at": "2026-11-25T08:44:28.919946+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -3967,7 +3967,7 @@
       "published_at": "Tue, 24 Nov 2026 00:00:00 GMT",
       "id": "ai-89a905d5eae9fa3e",
       "found_at": "2026-11-25T08:44:28.919946+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "AI vazifasini tasdiqlovchi tavsif yetishmaydi"
     },
@@ -3995,7 +3995,7 @@
       "published_at": "Tue, 24 Nov 2026 00:00:00 GMT",
       "id": "ai-a3c9028eefd69cfd",
       "found_at": "2026-11-25T08:44:28.919946+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -4011,7 +4011,7 @@
       "published_at": "Tue, 24 Nov 2026 13:00:00 GMT",
       "id": "ai-ac2f786b30f6d457",
       "found_at": "2026-11-25T08:44:28.919946+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -6237,7 +6237,7 @@
       "published_at": "Mon, 30 Nov 2026 00:00:00 GMT",
       "id": "ai-a435f3dde9cf1dba",
       "found_at": "2026-12-01T06:56:59.416685+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -6290,7 +6290,7 @@
       "published_at": "Mon, 30 Nov 2026 08:00:00 GMT",
       "id": "ai-c342853d324ffd16",
       "found_at": "2026-12-01T06:56:59.416685+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -6306,7 +6306,7 @@
       "published_at": "Mon, 30 Nov 2026 00:00:00 GMT",
       "id": "ai-ed36a6f663ddfbb0",
       "found_at": "2026-12-01T06:56:59.416685+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -6338,7 +6338,7 @@
       "published_at": "Tue, 01 Dec 2026 16:30:00 GMT",
       "id": "ai-0578a492dd719d53",
       "found_at": "2026-12-02T04:35:07.568922+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -7269,7 +7269,7 @@
       "published_at": "Wed, 02 Dec 2026 00:00:00 GMT",
       "id": "ai-02aec8b53abe4b23",
       "found_at": "2026-12-03T05:08:13.384606+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -7348,7 +7348,7 @@
       "published_at": "Wed, 02 Dec 2026 01:05:00 GMT",
       "id": "ai-1e64b36b869d8d72",
       "found_at": "2026-12-03T05:08:13.384606+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -7362,7 +7362,7 @@
       "published_at": "Wed, 02 Dec 2026 00:00:00 GMT",
       "id": "ai-29451cfad35c65c6",
       "found_at": "2026-12-03T05:08:13.384606+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -7532,7 +7532,7 @@
       "published_at": "Wed, 02 Dec 2026 08:00:00 GMT",
       "id": "ai-5bd1befd09e03063",
       "found_at": "2026-12-03T05:08:13.384606+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -7777,7 +7777,7 @@
       "published_at": "Wed, 02 Dec 2026 00:00:00 GMT",
       "id": "ai-b0b0d8a03e09294c",
       "found_at": "2026-12-03T05:08:13.384606+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -7814,7 +7814,7 @@
       "published_at": "Wed, 02 Dec 2026 20:00:00 GMT",
       "id": "ai-b29cd02dde08de01",
       "found_at": "2026-12-03T05:08:13.384606+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -7940,7 +7940,7 @@
       "published_at": "Wed, 02 Dec 2026 20:00:00 GMT",
       "id": "ai-cb268dfcb2ffdabc",
       "found_at": "2026-12-03T05:08:13.384606+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -8284,7 +8284,7 @@
       "published_at": "Thu, 03 Dec 2026 08:00:00 GMT",
       "id": "ai-3e66faa090f5761e",
       "found_at": "2026-12-04T06:00:21.517106+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -8425,7 +8425,7 @@
       "published_at": "Thu, 03 Dec 2026 14:00:00 GMT",
       "id": "ai-4cb875fa8c036c79",
       "found_at": "2026-12-04T06:00:21.517106+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -8602,7 +8602,7 @@
       "published_at": "Thu, 03 Dec 2026 12:00:00 GMT",
       "id": "ai-945434b71ed25cba",
       "found_at": "2026-12-04T06:00:21.517106+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -9287,7 +9287,7 @@
       "published_at": "Fri, 04 Dec 2026 16:00:00 GMT",
       "id": "ai-7dd96501f27b5a89",
       "found_at": "2026-12-04T22:33:28.681953+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -9303,7 +9303,7 @@
       "published_at": "Fri, 04 Dec 2026 00:00:00 GMT",
       "id": "ai-d5586bff1aad9fb6",
       "found_at": "2026-12-05T04:26:14.383119+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -9753,7 +9753,7 @@
       "published_at": "Sat, 05 Dec 2026 09:00:00 GMT",
       "id": "ai-4f74d0be62886077",
       "found_at": "2026-12-05T22:20:58.901468+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -11006,7 +11006,7 @@
       "published_at": "2026-12-07T07:08:51-08:00",
       "id": "ai-6c99d0dfd1dbb360",
       "found_at": "2026-12-08T16:48:56.902653+00:00",
-      "last_seen_at": "2026-12-08T16:48:56.902653+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -11141,7 +11141,7 @@
       "published_at": "Tue, 08 Dec 2026 05:00:00 GMT",
       "id": "ai-9d9823e93f22dcd6",
       "found_at": "2026-12-08T16:48:56.902653+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -11572,7 +11572,7 @@
       "published_at": "Tue, 08 Dec 2026 08:00:00 GMT",
       "id": "ai-6e720a665ec56d08",
       "found_at": "2026-12-09T02:42:00.760193+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -11754,7 +11754,7 @@
       "published_at": "Tue, 08 Dec 2026 18:00:00 GMT",
       "id": "ai-ed1489c8631c87b3",
       "found_at": "2026-12-09T02:42:00.760193+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -12296,7 +12296,7 @@
       "published_at": "Wed, 09 Dec 2026 16:00:00 GMT",
       "id": "ai-8e6b1c07d0ac437b",
       "found_at": "2026-12-09T16:55:14.540569+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -12637,7 +12637,7 @@
       "published_at": "Wed, 09 Dec 2026 23:00:00 +0000",
       "id": "ai-08814ecb4c0014b7",
       "found_at": "2026-12-10T06:55:18.515343+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -12674,7 +12674,7 @@
       "published_at": "Thu, 10 Dec 2026 02:00:00 +0000",
       "id": "ai-33b81cd4895a6a78",
       "found_at": "2026-12-10T06:55:18.515343+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -12707,7 +12707,7 @@
       "published_at": "Wed, 09 Dec 2026 18:00:00 GMT",
       "id": "ai-9aaa3714ce73d712",
       "found_at": "2026-12-10T06:55:18.515343+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -12723,7 +12723,7 @@
       "published_at": "Wed, 09 Dec 2026 09:00:00 GMT",
       "id": "ai-d07834eb3d561c92",
       "found_at": "2026-12-10T06:55:18.515343+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -12742,7 +12742,7 @@
       "published_at": "Wed, 09 Dec 2026 22:30:00 +0000",
       "id": "ai-e472e806ce2378d4",
       "found_at": "2026-12-10T06:55:18.515343+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -12831,7 +12831,7 @@
       "published_at": "Thu, 10 Dec 2026 23:00:00 +0000",
       "id": "ai-11bfe9f7d123a392",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -12847,7 +12847,7 @@
       "published_at": "Thu, 10 Dec 2026 17:00:00 +0000",
       "id": "ai-1da7d8d014844a5c",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -12864,7 +12864,7 @@
       "published_at": "Thu, 10 Dec 2026 17:00:00 +0000",
       "id": "ai-1dec50245a9c5b34",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -12918,25 +12918,18 @@
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
     {
-      "name": "Dotmail by OpenAI",
+      "name": "GPT-6.3 Astra",
       "url": "https://producthunt.com/products/openai",
-      "description": "Give your ChatGPT agent its own email address",
+      "description": "OpenAI's new flagship that sees, hears and works for hours",
       "source": "Product Hunt",
       "source_url": "https://www.producthunt.com/feed",
       "categories": [],
-      "published_at": "2026-12-09T02:31:35-08:00",
+      "published_at": "2026-12-11T13:25:35-08:00",
       "id": "ai-24131615e23e1d71",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
-      "status": "approved",
-      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
-      "category": "Katta Til Modellari",
-      "approved_at": "2026-12-11T00:16:43.519102+00:00",
-      "evidence": {
-        "source_url": "https://www.producthunt.com/feed",
-        "excerpt": "Give your ChatGPT agent its own email address",
-        "rule": "explicit-ai-function-v1"
-      }
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "pending",
+      "reason": "AI vazifasi yetarlicha aniq tavsiflanmagan"
     },
     {
       "name": "Additional privacy information for Australian users",
@@ -12948,7 +12941,7 @@
       "published_at": "Thu, 10 Dec 2026 12:00:00 GMT",
       "id": "ai-262bf506e3e1dae9",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -12979,7 +12972,7 @@
       "published_at": "Thu, 10 Dec 2026 17:00:00 +0000",
       "id": "ai-2c09bafe469e1be8",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13025,7 +13018,7 @@
       "published_at": "Thu, 10 Dec 2026 17:00:00 +0000",
       "id": "ai-3ac70b86c0c6f108",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -13041,7 +13034,7 @@
       "published_at": "Thu, 10 Dec 2026 08:00:00 GMT",
       "id": "ai-4009cd96dd729370",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -13057,7 +13050,7 @@
       "published_at": "Thu, 10 Dec 2026 15:00:00 GMT",
       "id": "ai-41662e5aecd5b067",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13150,7 +13143,7 @@
       "published_at": "Thu, 10 Dec 2026 14:00:00 +0000",
       "id": "ai-6eb36c86d1ffa250",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13197,7 +13190,7 @@
       "published_at": "Thu, 10 Dec 2026 16:00:00 +0000",
       "id": "ai-8b61f33c514458c8",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13290,7 +13283,7 @@
       "published_at": "Thu, 10 Dec 2026 17:00:00 +0000",
       "id": "ai-c003f20a5c0256ef",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -13321,7 +13314,7 @@
       "published_at": "Thu, 10 Dec 2026 18:00:00 +0000",
       "id": "ai-cdb1d2b9de8d9be1",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -13337,7 +13330,7 @@
       "published_at": "Thu, 10 Dec 2026 14:00:00 GMT",
       "id": "ai-cf030aa2cfc26279",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
     },
@@ -13353,7 +13346,7 @@
       "published_at": "Thu, 10 Dec 2026 16:00:00 +0000",
       "id": "ai-d1e6244b4f7c3326",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13370,7 +13363,7 @@
       "published_at": "Thu, 10 Dec 2026 17:00:00 +0000",
       "id": "ai-d84a02b6fe9592f3",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13431,7 +13424,7 @@
       "published_at": "Thu, 10 Dec 2026 17:00:00 +0000",
       "id": "ai-e132c1bbde653903",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13510,7 +13503,7 @@
       "published_at": "Thu, 10 Dec 2026 17:00:00 +0000",
       "id": "ai-f2b8fd3b28cd3345",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13527,7 +13520,7 @@
       "published_at": "Thu, 10 Dec 2026 12:00:00 +0000",
       "id": "ai-fffdb7156e689df1",
       "found_at": "2026-12-11T00:16:43.519102+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13541,7 +13534,7 @@
       "published_at": "2026-12-10T08:45:30-08:00",
       "id": "ai-1d4fadb35edbb0a5",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13555,7 +13548,7 @@
       "published_at": "2026-12-08T04:01:08-08:00",
       "id": "ai-223020143e00c577",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13569,7 +13562,7 @@
       "published_at": "2026-12-10T11:13:47-08:00",
       "id": "ai-31506b706e54fbb5",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Qidiruv va Tadqiqot",
@@ -13583,16 +13576,23 @@
     {
       "name": "Claude Duet",
       "url": "https://producthunt.com/products/claude-cowork-plugins",
-      "description": "Your AI coworker that spots what needs attention",
+      "description": "Proactive AI agent for work",
       "source": "Product Hunt",
       "source_url": "https://www.producthunt.com/feed",
       "categories": [],
-      "published_at": "2026-12-10T19:40:34-08:00",
+      "published_at": "2026-12-10T16:59:43-08:00",
       "id": "ai-360ab3ebd75f477a",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
-      "status": "pending",
-      "reason": "AI vazifasi yetarlicha aniq tavsiflanmagan"
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Katta Til Modellari",
+      "approved_at": "2026-12-12T08:15:21.736111+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Proactive AI agent for work",
+        "rule": "explicit-ai-function-v1"
+      }
     },
     {
       "name": "Clarify Signals",
@@ -13604,7 +13604,7 @@
       "published_at": "2026-12-10T09:42:18-08:00",
       "id": "ai-37c24fd13942fccb",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13618,7 +13618,7 @@
       "published_at": "2026-11-30T21:08:15-08:00",
       "id": "ai-3b27783c76125150",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dasturlash va Kod",
@@ -13639,7 +13639,7 @@
       "published_at": "2026-12-10T04:02:00-08:00",
       "id": "ai-463a62b6ed0e168a",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13653,7 +13653,7 @@
       "published_at": "2026-12-10T02:19:53-08:00",
       "id": "ai-504c81e4b7bb5ff3",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13667,7 +13667,7 @@
       "published_at": "2026-12-01T09:04:55-08:00",
       "id": "ai-519c41a0e66cec16",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "AI vazifasi yetarlicha aniq tavsiflanmagan"
     },
@@ -13681,7 +13681,7 @@
       "published_at": "2026-12-10T12:23:53-08:00",
       "id": "ai-51b07f50d526636d",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "AI vazifasi yetarlicha aniq tavsiflanmagan"
     },
@@ -13695,7 +13695,7 @@
       "published_at": "2026-12-10T21:13:13-08:00",
       "id": "ai-5b0c008502767f02",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13709,7 +13709,7 @@
       "published_at": "2026-12-08T20:46:33-08:00",
       "id": "ai-6378508e09f10fd7",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13723,7 +13723,7 @@
       "published_at": "2026-12-10T19:12:33-08:00",
       "id": "ai-65746d978fed209f",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "AI vazifasi yetarlicha aniq tavsiflanmagan"
     },
@@ -13737,7 +13737,7 @@
       "published_at": "2026-12-09T12:23:10-08:00",
       "id": "ai-7d48a181b0481998",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "AI vazifasi yetarlicha aniq tavsiflanmagan"
     },
@@ -13753,7 +13753,7 @@
       "published_at": "Fri, 11 Dec 2026 03:00:00 +0000",
       "id": "ai-8796f7abf12122ab",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13767,7 +13767,7 @@
       "published_at": "2026-12-10T05:05:29-08:00",
       "id": "ai-8940cd73c241ac63",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13781,7 +13781,7 @@
       "published_at": "2026-12-02T05:16:36-08:00",
       "id": "ai-9546aa9ed2a34b2f",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13795,7 +13795,7 @@
       "published_at": "2026-12-09T18:30:25-08:00",
       "id": "ai-9bf7f3590176eeb9",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13809,7 +13809,7 @@
       "published_at": "2026-12-07T02:00:43-08:00",
       "id": "ai-b91b3533121c0117",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -13830,7 +13830,7 @@
       "published_at": "2026-12-10T00:07:31-08:00",
       "id": "ai-bf2b13e779bb37bc",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "AI vazifasi yetarlicha aniq tavsiflanmagan"
     },
@@ -13844,7 +13844,7 @@
       "published_at": "2026-12-10T23:10:11-08:00",
       "id": "ai-d8b7fa4a35667edb",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dasturlash va Kod",
@@ -13865,7 +13865,7 @@
       "published_at": "2026-12-01T05:00:38-08:00",
       "id": "ai-e52ee79f99e69318",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "AI vazifasi yetarlicha aniq tavsiflanmagan"
     },
@@ -13879,7 +13879,7 @@
       "published_at": "2026-12-10T09:40:36-08:00",
       "id": "ai-eadbf9fbfa48c6f3",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "rejected",
       "reason": "AI funksiyasi haqida aniq dalil yo‘q"
     },
@@ -13893,7 +13893,7 @@
       "published_at": "2026-12-10T12:23:41-08:00",
       "id": "ai-eb38894e07284612",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dasturlash va Kod",
@@ -13914,7 +13914,7 @@
       "published_at": "2026-12-10T06:49:42-08:00",
       "id": "ai-f21b29eba183cb01",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "AI vazifasi yetarlicha aniq tavsiflanmagan"
     },
@@ -13928,7 +13928,405 @@
       "published_at": "2026-12-09T20:15:53-08:00",
       "id": "ai-f53759db9fd5f92f",
       "found_at": "2026-12-11T15:26:11.164931+00:00",
-      "last_seen_at": "2026-12-11T15:26:11.164931+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "pending",
+      "reason": "AI vazifasi yetarlicha aniq tavsiflanmagan"
+    },
+    {
+      "name": "Weaver",
+      "url": "https://producthunt.com/products/weaver-5",
+      "description": "Your proactive AI agent for email and message",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-10T17:56:00-08:00",
+      "id": "ai-02ab242a6a003ed7",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-12T08:15:21.736111+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Your proactive AI agent for email and message",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "SidePulse",
+      "url": "https://producthunt.com/products/sidepulse",
+      "description": "Ambient display for the MacBook Pro SD Card slot",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-10-16T02:12:46-07:00",
+      "id": "ai-050fd8bb9c1dc60e",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "Pocket Clear",
+      "url": "https://producthunt.com/products/pocket-clear-2",
+      "description": "The 5-second expense tracker",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-08T10:38:47-08:00",
+      "id": "ai-0bd00b4645795f66",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "Echoes",
+      "url": "https://producthunt.com/products/echoes-4",
+      "description": "Call anyone, in any language, in a voice like yours",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-07T13:04:51-08:00",
+      "id": "ai-10c33bf2bcc7e5a8",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "Wenya",
+      "url": "https://producthunt.com/products/wenya",
+      "description": "Find a time that works for everyone, right in the chat",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-04T10:36:53-08:00",
+      "id": "ai-19d29f0c4b7f8237",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "Plooi",
+      "url": "https://producthunt.com/products/plooi",
+      "description": "SFTP, SSH, SQL, sync & backups for every server you manage",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-02T12:04:57-08:00",
+      "id": "ai-1ea816ef20c5ea9f",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "Amazon Trainium3SR",
+      "url": "https://producthunt.com/products/amazon-trainium3sr",
+      "description": "AWS's two-chip inference system for faster token output",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-02T10:04:17-08:00",
+      "id": "ai-3978b5976d70c947",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "ScreenRide for Tesla",
+      "url": "https://producthunt.com/products/screenride-for-tesla",
+      "description": "Your Tesla's touchscreen as a Mac display and iPhone mirror",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-07T17:59:27-08:00",
+      "id": "ai-41ed4bd013333885",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "Veinote",
+      "url": "https://producthunt.com/products/veinote",
+      "description": "Write, record and co-write your songs in one place",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-24T19:48:08-08:00",
+      "id": "ai-4320ae55b3d7c069",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "Hipshot",
+      "url": "https://producthunt.com/products/hipshot",
+      "description": "A waist-level camera for iPhone Duo",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-06T21:59:50-08:00",
+      "id": "ai-46ac74411918739e",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "Floodlight",
+      "url": "https://producthunt.com/products/floodlight",
+      "description": "Free, on-device photo and video search",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-06T11:31:19-08:00",
+      "id": "ai-54149797416f0c94",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "10 years of showing our work in health and AI",
+      "url": "https://blog.google/innovation-and-ai/technology/health/10-years-health-ai-research",
+      "description": "A woman wearing a doctor's coat kneeling down and speaking to a child.",
+      "source": "Google",
+      "source_url": "https://blog.google/rss/",
+      "categories": [
+        "Health"
+      ],
+      "published_at": "Fri, 11 Dec 2026 17:00:00 +0000",
+      "id": "ai-5543a982f0de6d2a",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "pending",
+      "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
+    },
+    {
+      "name": "KanaSensei",
+      "url": "https://producthunt.com/products/kanasensei",
+      "description": "Learn hiragana, katakana and JLPT kanji",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-03T04:34:51-08:00",
+      "id": "ai-5b17dc5f9f437521",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "Roma",
+      "url": "https://producthunt.com/products/roma-2",
+      "description": "The to-do list for your AI agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-11T07:47:27-08:00",
+      "id": "ai-60a70c5990df666f",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-12T08:15:21.736111+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "The to-do list for your AI agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Sonura 1.0",
+      "url": "https://producthunt.com/products/sonura",
+      "description": "Audio and visual studio with a browser-based DAW",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-26T02:32:22-08:00",
+      "id": "ai-64615b9b9c416cee",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "Tabifai",
+      "url": "https://producthunt.com/products/tabifai",
+      "description": "AI builds and repairs your web scrapers",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-10-29T04:23:20-07:00",
+      "id": "ai-663b46613a9955c6",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "pending",
+      "reason": "AI vazifasi yoki kategoriyasi noaniq"
+    },
+    {
+      "name": "PdfMaker",
+      "url": "https://producthunt.com/products/pdfmaker",
+      "description": "Turn HTML and CSS into print-ready CMYK PDF/X files",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-07T15:15:06-08:00",
+      "id": "ai-66d3fd675c5be05f",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "14 of the top Nano Banana trends of 2026",
+      "url": "https://blog.google/products-and-platforms/products/gemini/nano-banana-trends-2026",
+      "description": "A bunch of three bananas rendered in multiple styles, including stained glass, embroidery, and chocolate",
+      "source": "Google",
+      "source_url": "https://blog.google/rss/",
+      "categories": [
+        "Gemini"
+      ],
+      "published_at": "Fri, 11 Dec 2026 17:00:00 +0000",
+      "id": "ai-81712396f7219f4e",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "SnapDraw 2.0",
+      "url": "https://producthunt.com/products/snapdraw",
+      "description": "Pin a screenshot on top and paste its path into your agent",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-05T06:59:08-08:00",
+      "id": "ai-8b8208ee33b4e7e9",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "horin",
+      "url": "https://producthunt.com/products/horin",
+      "description": "a minimalistic, fast, native calendar for macOS",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-05T16:49:58-08:00",
+      "id": "ai-b612eed4b228c30d",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "BugSnap",
+      "url": "https://producthunt.com/products/bugsnap-2",
+      "description": "Invisible 18 KB bug widget with auto privacy masking",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-04T21:08:14-08:00",
+      "id": "ai-c008b251e3a9f325",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "Athletica",
+      "url": "https://producthunt.com/products/athletica-3",
+      "description": "Recovery and training for hybrid athletes",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-03T05:46:29-08:00",
+      "id": "ai-c3e23efb628c3236",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "source": "OpenAI",
+      "source_url": "https://openai.com/news/rss.xml",
+      "categories": [
+        "Product"
+      ],
+      "published_at": "Fri, 11 Dec 2026 19:00:00 GMT",
+      "id": "ai-c530ccf1893932c2",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "pending",
+      "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
+    },
+    {
+      "name": "Tappla",
+      "url": "https://producthunt.com/products/tappla",
+      "description": "Your own TV apps from the video you already have",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-26T03:26:33-08:00",
+      "id": "ai-cad53a7df8311518",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "description": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "source": "OpenAI",
+      "source_url": "https://openai.com/news/rss.xml",
+      "categories": [],
+      "published_at": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "id": "ai-e81222d1930030d5",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "pending",
+      "reason": "Yangilik maqolasi: alohida mahsulot ekanini tekshirish kerak"
+    },
+    {
+      "name": "ScreenFit",
+      "url": "https://producthunt.com/products/screenfit",
+      "description": "Make your shared screen readable in every meeting",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-16T23:43:04-08:00",
+      "id": "ai-ef8c96d637915a64",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
+      "status": "rejected",
+      "reason": "AI funksiyasi haqida aniq dalil yo‘q"
+    },
+    {
+      "name": "Tickabee",
+      "url": "https://producthunt.com/products/tickabee",
+      "description": "Schedule social media inside ChatGPT and Claude",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-10T09:48:26-08:00",
+      "id": "ai-fa9602fe8394c5d7",
+      "found_at": "2026-12-12T08:15:21.736111+00:00",
+      "last_seen_at": "2026-12-12T08:15:21.736111+00:00",
       "status": "pending",
       "reason": "AI vazifasi yetarlicha aniq tavsiflanmagan"
     }
