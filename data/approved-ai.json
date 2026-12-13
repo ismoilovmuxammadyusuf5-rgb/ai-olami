@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T00:16:05.494442+00:00",
+  "updated_at": "2026-12-13T13:37:51.504256+00:00",
   "tools": [
     {
       "name": "doola MCP",
@@ -2075,27 +2075,6 @@
       }
     },
     {
-      "name": "Gemini 4 Live & Live Translate",
-      "url": "https://producthunt.com/products/gemini-6",
-      "description": "Faster live voice AI and speech translation in 70+ languages",
-      "source": "Product Hunt",
-      "source_url": "https://www.producthunt.com/feed",
-      "categories": [],
-      "published_at": "2026-12-02T09:19:12-08:00",
-      "id": "ai-2103726b006f3f72",
-      "found_at": "2026-12-07T15:32:37.917432+00:00",
-      "last_seen_at": "2026-12-08T05:06:05.520110+00:00",
-      "status": "approved",
-      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
-      "category": "Ovoz va Musiqa",
-      "approved_at": "2026-12-07T15:32:37.917432+00:00",
-      "evidence": {
-        "source_url": "https://www.producthunt.com/feed",
-        "excerpt": "Faster live voice AI and speech translation in 70+ languages",
-        "rule": "explicit-ai-function-v1"
-      }
-    },
-    {
       "name": "Alesia",
       "url": "https://producthunt.com/products/alesia",
       "description": "On-device AI Firewall for Agents, Data & Shadow AI",
@@ -2987,7 +2966,7 @@
       "published_at": "2026-12-11T07:47:27-08:00",
       "id": "ai-60a70c5990df666f",
       "found_at": "2026-12-12T08:15:21.736111+00:00",
-      "last_seen_at": "2026-12-13T00:16:05.494442+00:00",
+      "last_seen_at": "2026-12-13T13:37:51.504256+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -3008,7 +2987,7 @@
       "published_at": "2026-12-11T07:43:21-08:00",
       "id": "ai-15f68db8a7e8419c",
       "found_at": "2026-12-13T00:16:05.494442+00:00",
-      "last_seen_at": "2026-12-13T00:16:05.494442+00:00",
+      "last_seen_at": "2026-12-13T13:37:51.504256+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -3016,6 +2995,69 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "Proactive AI sales agent finds leads, runs demos, wins deals",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Treehouse",
+      "url": "https://producthunt.com/products/treehouse-2",
+      "description": "A shared folder for your team and your AI agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-27T13:12:58-08:00",
+      "id": "ai-4556d0bf3ad95e9c",
+      "found_at": "2026-12-13T13:37:51.504256+00:00",
+      "last_seen_at": "2026-12-13T13:37:51.504256+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-13T13:37:51.504256+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "A shared folder for your team and your AI agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "DocsAlot Support Widget",
+      "url": "https://producthunt.com/products/docsalot-2",
+      "description": "AI support answers from your docs, right on your website",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-11T14:23:47-08:00",
+      "id": "ai-95437c6007cc048e",
+      "found_at": "2026-12-13T13:37:51.504256+00:00",
+      "last_seen_at": "2026-12-13T13:37:51.504256+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Qidiruv va Tadqiqot",
+      "approved_at": "2026-12-13T13:37:51.504256+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "AI support answers from your docs, right on your website",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "ArtifactKit",
+      "url": "https://producthunt.com/products/artifactkit",
+      "description": "One home for the artifacts you make with any AI agent",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-04T03:51:13-08:00",
+      "id": "ai-9e1f3ea219b709a9",
+      "found_at": "2026-12-13T13:37:51.504256+00:00",
+      "last_seen_at": "2026-12-13T13:37:51.504256+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-13T13:37:51.504256+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "One home for the artifacts you make with any AI agent",
         "rule": "explicit-ai-function-v1"
       }
     }
