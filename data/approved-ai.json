@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-13T13:37:51.504256+00:00",
+  "updated_at": "2026-12-14T05:08:19.627571+00:00",
   "tools": [
     {
       "name": "doola MCP",
@@ -2966,7 +2966,7 @@
       "published_at": "2026-12-11T07:47:27-08:00",
       "id": "ai-60a70c5990df666f",
       "found_at": "2026-12-12T08:15:21.736111+00:00",
-      "last_seen_at": "2026-12-13T13:37:51.504256+00:00",
+      "last_seen_at": "2026-12-14T05:08:19.627571+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -2987,7 +2987,7 @@
       "published_at": "2026-12-11T07:43:21-08:00",
       "id": "ai-15f68db8a7e8419c",
       "found_at": "2026-12-13T00:16:05.494442+00:00",
-      "last_seen_at": "2026-12-13T13:37:51.504256+00:00",
+      "last_seen_at": "2026-12-14T05:08:19.627571+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -3008,7 +3008,7 @@
       "published_at": "2026-11-27T13:12:58-08:00",
       "id": "ai-4556d0bf3ad95e9c",
       "found_at": "2026-12-13T13:37:51.504256+00:00",
-      "last_seen_at": "2026-12-13T13:37:51.504256+00:00",
+      "last_seen_at": "2026-12-14T05:08:19.627571+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -3016,6 +3016,27 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "A shared folder for your team and your AI agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Aucert",
+      "url": "https://producthunt.com/products/aucert",
+      "description": "Expert AI agents that verify every mobile release",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-11T09:21:37-08:00",
+      "id": "ai-91102a694708bfef",
+      "found_at": "2026-12-13T13:37:51.504256+00:00",
+      "last_seen_at": "2026-12-14T05:08:19.627571+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-14T05:08:19.627571+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Expert AI agents that verify every mobile release",
         "rule": "explicit-ai-function-v1"
       }
     },
@@ -3029,7 +3050,7 @@
       "published_at": "2026-12-11T14:23:47-08:00",
       "id": "ai-95437c6007cc048e",
       "found_at": "2026-12-13T13:37:51.504256+00:00",
-      "last_seen_at": "2026-12-13T13:37:51.504256+00:00",
+      "last_seen_at": "2026-12-14T05:08:19.627571+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Qidiruv va Tadqiqot",
@@ -3050,7 +3071,7 @@
       "published_at": "2026-12-04T03:51:13-08:00",
       "id": "ai-9e1f3ea219b709a9",
       "found_at": "2026-12-13T13:37:51.504256+00:00",
-      "last_seen_at": "2026-12-13T13:37:51.504256+00:00",
+      "last_seen_at": "2026-12-14T05:08:19.627571+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
