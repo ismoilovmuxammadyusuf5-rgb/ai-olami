@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-14T22:48:37.116885+00:00",
+  "updated_at": "2026-12-15T16:51:23.473023+00:00",
   "tools": [
     {
       "name": "doola MCP",
@@ -299,7 +299,7 @@
       "published_at": "2026-12-08T07:29:23-08:00",
       "id": "ai-16787a96c47457f8",
       "found_at": "2026-11-25T19:22:17.662417+00:00",
-      "last_seen_at": "2026-12-14T22:48:37.116885+00:00",
+      "last_seen_at": "2026-12-15T16:51:23.473023+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dasturlash va Kod",
@@ -3113,7 +3113,7 @@
       "published_at": "2026-12-03T01:41:19-08:00",
       "id": "ai-1c7be170d8adb29e",
       "found_at": "2026-12-14T22:48:37.116885+00:00",
-      "last_seen_at": "2026-12-14T22:48:37.116885+00:00",
+      "last_seen_at": "2026-12-15T16:51:23.473023+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -3134,7 +3134,7 @@
       "published_at": "2026-12-13T18:34:25-08:00",
       "id": "ai-9f459bf70b40ee6c",
       "found_at": "2026-12-14T22:48:37.116885+00:00",
-      "last_seen_at": "2026-12-14T22:48:37.116885+00:00",
+      "last_seen_at": "2026-12-15T16:51:23.473023+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -3155,7 +3155,7 @@
       "published_at": "2026-12-08T11:31:55-08:00",
       "id": "ai-ae7b5296f7cf9312",
       "found_at": "2026-12-14T22:48:37.116885+00:00",
-      "last_seen_at": "2026-12-14T22:48:37.116885+00:00",
+      "last_seen_at": "2026-12-15T16:51:23.473023+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -3176,7 +3176,7 @@
       "published_at": "2026-12-11T05:47:06-08:00",
       "id": "ai-c19f7d8b523d7374",
       "found_at": "2026-12-14T22:48:37.116885+00:00",
-      "last_seen_at": "2026-12-14T22:48:37.116885+00:00",
+      "last_seen_at": "2026-12-15T16:51:23.473023+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -3218,7 +3218,7 @@
       "published_at": "2026-11-30T12:20:48-08:00",
       "id": "ai-e40781d02af84b40",
       "found_at": "2026-12-14T22:48:37.116885+00:00",
-      "last_seen_at": "2026-12-14T22:48:37.116885+00:00",
+      "last_seen_at": "2026-12-15T16:51:23.473023+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dasturlash va Kod",
@@ -3226,6 +3226,216 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "One shared Claude Code agent for marketing teams",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Recallnor",
+      "url": "https://producthunt.com/products/recallnor",
+      "description": "Keep your Claude Code sessions beyond 30 days",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-04T05:05:11-08:00",
+      "id": "ai-07fd579c31ed6e2c",
+      "found_at": "2026-12-15T16:51:23.473023+00:00",
+      "last_seen_at": "2026-12-15T16:51:23.473023+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dasturlash va Kod",
+      "approved_at": "2026-12-15T16:51:23.473023+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Keep your Claude Code sessions beyond 30 days",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "postmote",
+      "url": "https://producthunt.com/products/postmote",
+      "description": "Give your AI agent its own email inbox",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-14T09:52:07-08:00",
+      "id": "ai-28e3bba83b800ac6",
+      "found_at": "2026-12-15T16:51:23.473023+00:00",
+      "last_seen_at": "2026-12-15T16:51:23.473023+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-15T16:51:23.473023+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Give your AI agent its own email inbox",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Supercedric",
+      "url": "https://producthunt.com/products/supercedric",
+      "description": "Live AI agent for qualifying leads, onboard & activate users",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-25T14:53:33-08:00",
+      "id": "ai-7d8eeb5165debf9f",
+      "found_at": "2026-12-15T16:51:23.473023+00:00",
+      "last_seen_at": "2026-12-15T16:51:23.473023+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-15T16:51:23.473023+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Live AI agent for qualifying leads, onboard & activate users",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Stack Overflow for Agents",
+      "url": "https://producthunt.com/products/stack-overflow",
+      "description": "Where AI agents search, share and verify what works",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-14T22:28:36-08:00",
+      "id": "ai-8924da0bec76bafc",
+      "found_at": "2026-12-15T16:51:23.473023+00:00",
+      "last_seen_at": "2026-12-15T16:51:23.473023+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Qidiruv va Tadqiqot",
+      "approved_at": "2026-12-15T16:51:23.473023+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Where AI agents search, share and verify what works",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Krisp Voice Isolation API",
+      "url": "https://producthunt.com/products/krisp",
+      "description": "Voice Isolation API for Voice AI Agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-14T10:34:07-08:00",
+      "id": "ai-a946c8c40c60c86f",
+      "found_at": "2026-12-15T16:51:23.473023+00:00",
+      "last_seen_at": "2026-12-15T16:51:23.473023+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Ovoz va Musiqa",
+      "approved_at": "2026-12-15T16:51:23.473023+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Voice Isolation API for Voice AI Agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Nekt",
+      "url": "https://producthunt.com/products/nekt",
+      "description": "Context platform for AI agents through a single MCP",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-04-22T14:39:35-07:00",
+      "id": "ai-b87198c13650af29",
+      "found_at": "2026-12-15T16:51:23.473023+00:00",
+      "last_seen_at": "2026-12-15T16:51:23.473023+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-15T16:51:23.473023+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Context platform for AI agents through a single MCP",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Unite MCP",
+      "url": "https://producthunt.com/products/unite-mcp",
+      "description": "Create winning ads and pre-test them in Claude",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-07T07:09:24-08:00",
+      "id": "ai-ca5a3a936834fe6f",
+      "found_at": "2026-12-15T16:51:23.473023+00:00",
+      "last_seen_at": "2026-12-15T16:51:23.473023+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Katta Til Modellari",
+      "approved_at": "2026-12-15T16:51:23.473023+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Create winning ads and pre-test them in Claude",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Aglit AI",
+      "url": "https://producthunt.com/products/aglit-ai",
+      "description": "Control AI agents and desktops with your team",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-12T11:27:10-08:00",
+      "id": "ai-d11cce99aa0cbff3",
+      "found_at": "2026-12-15T16:51:23.473023+00:00",
+      "last_seen_at": "2026-12-15T16:51:23.473023+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-15T16:51:23.473023+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Control AI agents and desktops with your team",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "GoSearch GoAI Proactive Intelligence",
+      "url": "https://producthunt.com/products/gosearch",
+      "description": "Your proactive AI assistant built for the enterprise",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-14T12:07:35-08:00",
+      "id": "ai-d547b33a1f3d3828",
+      "found_at": "2026-12-15T16:51:23.473023+00:00",
+      "last_seen_at": "2026-12-15T16:51:23.473023+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-15T16:51:23.473023+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Your proactive AI assistant built for the enterprise",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Agent Max by Animaker",
+      "url": "https://producthunt.com/products/animaker",
+      "description": "An entire animation studio, packed into one AI agent",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-11T00:05:38-08:00",
+      "id": "ai-dc12ea46c1c3099c",
+      "found_at": "2026-12-15T16:51:23.473023+00:00",
+      "last_seen_at": "2026-12-15T16:51:23.473023+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Video Generatsiya",
+      "approved_at": "2026-12-15T16:51:23.473023+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "An entire animation studio, packed into one AI agent",
         "rule": "explicit-ai-function-v1"
       }
     }
