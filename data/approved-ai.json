@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18T05:30:23.265875+00:00",
+  "updated_at": "2026-12-18T12:54:27.744616+00:00",
   "tools": [
     {
       "name": "doola MCP",
@@ -3604,6 +3604,216 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "Edit any video by chatting",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Swytchcode Agent Policies",
+      "url": "https://producthunt.com/products/swytchcode",
+      "description": "Control how AI agents access and execute APIs",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-05T07:35:12-08:00",
+      "id": "ai-1fa8b231f246b903",
+      "found_at": "2026-12-18T12:54:27.744616+00:00",
+      "last_seen_at": "2026-12-18T12:54:27.744616+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-18T12:54:27.744616+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Control how AI agents access and execute APIs",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Raycast Agents",
+      "url": "https://producthunt.com/products/raycast",
+      "description": "A Mac app to code and get work done with AI agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-17T08:01:56-08:00",
+      "id": "ai-1ffc8df40acbbb10",
+      "found_at": "2026-12-18T12:54:27.744616+00:00",
+      "last_seen_at": "2026-12-18T12:54:27.744616+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dasturlash va Kod",
+      "approved_at": "2026-12-18T12:54:27.744616+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "A Mac app to code and get work done with AI agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "ulpaso",
+      "url": "https://producthunt.com/products/ulpaso-2",
+      "description": "Make a song with AI and edit it track by track",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-17T06:27:12-08:00",
+      "id": "ai-24bad5dd0acfa247",
+      "found_at": "2026-12-18T12:54:27.744616+00:00",
+      "last_seen_at": "2026-12-18T12:54:27.744616+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Ovoz va Musiqa",
+      "approved_at": "2026-12-18T12:54:27.744616+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Make a song with AI and edit it track by track",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Sprocket",
+      "url": "https://producthunt.com/products/sprocket-2",
+      "description": "AI agent for building hardware products",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-17T08:57:41-08:00",
+      "id": "ai-6034bbe277ff3e36",
+      "found_at": "2026-12-18T12:54:27.744616+00:00",
+      "last_seen_at": "2026-12-18T12:54:27.744616+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-18T12:54:27.744616+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "AI agent for building hardware products",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "B8Grid",
+      "url": "https://producthunt.com/products/b8grid",
+      "description": "Source control for parallel AI coding agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-15T20:57:09-08:00",
+      "id": "ai-7dd82f5bcd7efb30",
+      "found_at": "2026-12-18T12:54:27.744616+00:00",
+      "last_seen_at": "2026-12-18T12:54:27.744616+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dasturlash va Kod",
+      "approved_at": "2026-12-18T12:54:27.744616+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Source control for parallel AI coding agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "tinytoken",
+      "url": "https://producthunt.com/products/tinytoken",
+      "description": "Track AI agent usage & resume chats from your Mac menu bar",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-17T16:45:21-08:00",
+      "id": "ai-8f621ee51c3afd02",
+      "found_at": "2026-12-18T12:54:27.744616+00:00",
+      "last_seen_at": "2026-12-18T12:54:27.744616+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Katta Til Modellari",
+      "approved_at": "2026-12-18T12:54:27.744616+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Track AI agent usage & resume chats from your Mac menu bar",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Bombastra",
+      "url": "https://producthunt.com/products/bombastra",
+      "description": "Build shared worlds with ChatGPT and Astra 6.3",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-17T04:37:27-08:00",
+      "id": "ai-9d544fb3f2a9eb89",
+      "found_at": "2026-12-18T12:54:27.744616+00:00",
+      "last_seen_at": "2026-12-18T12:54:27.744616+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Katta Til Modellari",
+      "approved_at": "2026-12-18T12:54:27.744616+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Build shared worlds with ChatGPT and Astra 6.3",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "NanoCorp",
+      "url": "https://producthunt.com/products/nanocorp",
+      "description": "AI agents that build, launch and run your online business",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-17T10:31:26-08:00",
+      "id": "ai-b1e0a565eb886f2a",
+      "found_at": "2026-12-18T12:54:27.744616+00:00",
+      "last_seen_at": "2026-12-18T12:54:27.744616+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-18T12:54:27.744616+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "AI agents that build, launch and run your online business",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Agentcall",
+      "url": "https://producthunt.com/products/agentcall-3",
+      "description": "Your AI agents join meetings and speak 90+ languages",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-11T00:59:36-08:00",
+      "id": "ai-b90f0b9f824006ca",
+      "found_at": "2026-12-18T12:54:27.744616+00:00",
+      "last_seen_at": "2026-12-18T12:54:27.744616+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-18T12:54:27.744616+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Your AI agents join meetings and speak 90+ languages",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "OpenQodex",
+      "url": "https://producthunt.com/products/openqodex",
+      "description": "Open source AI code review with your own AI subscription",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-16T23:37:07-08:00",
+      "id": "ai-fc719b838e07868c",
+      "found_at": "2026-12-18T12:54:27.744616+00:00",
+      "last_seen_at": "2026-12-18T12:54:27.744616+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dasturlash va Kod",
+      "approved_at": "2026-12-18T12:54:27.744616+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Open source AI code review with your own AI subscription",
         "rule": "explicit-ai-function-v1"
       }
     }
