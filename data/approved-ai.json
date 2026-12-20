@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-20T06:28:43.837541+00:00",
+  "updated_at": "2026-12-20T13:27:47.248514+00:00",
   "tools": [
     {
       "name": "doola MCP",
@@ -1735,27 +1735,6 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "An AI agent for splitting expenses in your group chat",
-        "rule": "explicit-ai-function-v1"
-      }
-    },
-    {
-      "name": "NotchOne",
-      "url": "https://producthunt.com/products/notchone",
-      "description": "Claude Code and Codex, living in your notch",
-      "source": "Product Hunt",
-      "source_url": "https://www.producthunt.com/feed",
-      "categories": [],
-      "published_at": "2026-12-02T04:16:28-08:00",
-      "id": "ai-d4f14366d98af2db",
-      "found_at": "2026-12-04T14:57:39.254489+00:00",
-      "last_seen_at": "2026-12-05T22:20:58.901468+00:00",
-      "status": "approved",
-      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
-      "category": "Dasturlash va Kod",
-      "approved_at": "2026-12-04T14:57:39.254489+00:00",
-      "evidence": {
-        "source_url": "https://www.producthunt.com/feed",
-        "excerpt": "Claude Code and Codex, living in your notch",
         "rule": "explicit-ai-function-v1"
       }
     },
@@ -3659,7 +3638,7 @@
       "published_at": "2026-12-17T06:27:12-08:00",
       "id": "ai-24bad5dd0acfa247",
       "found_at": "2026-12-18T12:54:27.744616+00:00",
-      "last_seen_at": "2026-12-20T06:28:43.837541+00:00",
+      "last_seen_at": "2026-12-20T13:27:47.248514+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Ovoz va Musiqa",
@@ -3701,7 +3680,7 @@
       "published_at": "2026-12-15T20:57:09-08:00",
       "id": "ai-7dd82f5bcd7efb30",
       "found_at": "2026-12-18T12:54:27.744616+00:00",
-      "last_seen_at": "2026-12-20T06:28:43.837541+00:00",
+      "last_seen_at": "2026-12-20T13:27:47.248514+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dasturlash va Kod",
@@ -3827,7 +3806,7 @@
       "published_at": "2026-12-07T14:52:51-08:00",
       "id": "ai-859deb03f5262d80",
       "found_at": "2026-12-19T14:15:42.797863+00:00",
-      "last_seen_at": "2026-12-20T06:28:43.837541+00:00",
+      "last_seen_at": "2026-12-20T13:27:47.248514+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dizayn va 3D",
@@ -3848,7 +3827,7 @@
       "published_at": "2026-12-16T06:07:16-08:00",
       "id": "ai-9c6b0e3c2444046c",
       "found_at": "2026-12-19T14:15:42.797863+00:00",
-      "last_seen_at": "2026-12-20T06:28:43.837541+00:00",
+      "last_seen_at": "2026-12-20T13:27:47.248514+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -3869,7 +3848,7 @@
       "published_at": "2026-11-03T22:57:55-08:00",
       "id": "ai-ee39c17db3ffe748",
       "found_at": "2026-12-19T14:15:42.797863+00:00",
-      "last_seen_at": "2026-12-20T06:28:43.837541+00:00",
+      "last_seen_at": "2026-12-20T13:27:47.248514+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -3877,6 +3856,111 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "Bring your AI agent (Instinct, Hermes etc) to the meeting",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Rocky",
+      "url": "https://producthunt.com/products/rocky-2",
+      "description": "AI Code Review With Your Own Models & Cloud",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-17T23:54:06-08:00",
+      "id": "ai-3cff4acd7ecb3818",
+      "found_at": "2026-12-20T13:27:47.248514+00:00",
+      "last_seen_at": "2026-12-20T13:27:47.248514+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dasturlash va Kod",
+      "approved_at": "2026-12-20T13:27:47.248514+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "AI Code Review With Your Own Models & Cloud",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Tarry",
+      "url": "https://producthunt.com/products/tarry",
+      "description": "A personal assistant that runs the AI on your own PC",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-19T22:19:19-08:00",
+      "id": "ai-3de50f2b6b8a90bd",
+      "found_at": "2026-12-20T13:27:47.248514+00:00",
+      "last_seen_at": "2026-12-20T13:27:47.248514+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-20T13:27:47.248514+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "A personal assistant that runs the AI on your own PC",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Perch",
+      "url": "https://producthunt.com/products/perch-15",
+      "description": "Your AI coding agents, in the Mac notch",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-13T01:17:06-08:00",
+      "id": "ai-46193cb5a96cc1b0",
+      "found_at": "2026-12-20T13:27:47.248514+00:00",
+      "last_seen_at": "2026-12-20T13:27:47.248514+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dasturlash va Kod",
+      "approved_at": "2026-12-20T13:27:47.248514+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Your AI coding agents, in the Mac notch",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "ZizkaDB",
+      "url": "https://producthunt.com/products/zizka-ai",
+      "description": "Open-source compliance database for AI agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-07T06:09:32-08:00",
+      "id": "ai-9187d3759bbecd8f",
+      "found_at": "2026-12-20T13:27:47.248514+00:00",
+      "last_seen_at": "2026-12-20T13:27:47.248514+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-20T13:27:47.248514+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Open-source compliance database for AI agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Hue",
+      "url": "https://producthunt.com/products/hue-5",
+      "description": "Test your AI agent in simulated Gmail, Slack and more",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-17T12:33:13-08:00",
+      "id": "ai-babc81ac3bdf182b",
+      "found_at": "2026-12-20T13:27:47.248514+00:00",
+      "last_seen_at": "2026-12-20T13:27:47.248514+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-20T13:27:47.248514+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Test your AI agent in simulated Gmail, Slack and more",
         "rule": "explicit-ai-function-v1"
       }
     }
