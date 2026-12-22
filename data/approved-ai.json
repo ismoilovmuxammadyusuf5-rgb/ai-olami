@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T01:31:29.752441+00:00",
+  "updated_at": "2026-12-22T09:01:28.101939+00:00",
   "tools": [
     {
       "name": "doola MCP",
@@ -3596,7 +3596,7 @@
       "published_at": "2026-12-20T10:44:55-08:00",
       "id": "ai-1ffc8df40acbbb10",
       "found_at": "2026-12-18T12:54:27.744616+00:00",
-      "last_seen_at": "2026-12-22T01:31:29.752441+00:00",
+      "last_seen_at": "2026-12-22T09:01:28.101939+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dasturlash va Kod",
@@ -3953,7 +3953,7 @@
       "published_at": "2026-12-17T11:05:13-08:00",
       "id": "ai-a9bafe29957a64db",
       "found_at": "2026-12-21T09:08:20.154816+00:00",
-      "last_seen_at": "2026-12-22T01:31:29.752441+00:00",
+      "last_seen_at": "2026-12-22T09:01:28.101939+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dizayn va 3D",
@@ -3974,7 +3974,7 @@
       "published_at": "2026-12-20T12:03:32-08:00",
       "id": "ai-c988eeb27e831544",
       "found_at": "2026-12-21T09:08:20.154816+00:00",
-      "last_seen_at": "2026-12-22T01:31:29.752441+00:00",
+      "last_seen_at": "2026-12-22T09:01:28.101939+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -3982,6 +3982,111 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "Find the AI agent making your Mac run hot",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Muse Network by Meta",
+      "url": "https://producthunt.com/products/muse-network-by-meta",
+      "description": "Let your AI agent make plans with your friends' agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-21T13:04:54-08:00",
+      "id": "ai-12325e23546f3c35",
+      "found_at": "2026-12-22T09:01:28.101939+00:00",
+      "last_seen_at": "2026-12-22T09:01:28.101939+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-22T09:01:28.101939+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Let your AI agent make plans with your friends' agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Gainflow",
+      "url": "https://producthunt.com/products/gainflow-2",
+      "description": "Any web page, as data for your AI agent.",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-10T12:30:29-08:00",
+      "id": "ai-2c7654c7e6f1d876",
+      "found_at": "2026-12-22T09:01:28.101939+00:00",
+      "last_seen_at": "2026-12-22T09:01:28.101939+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-22T09:01:28.101939+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Any web page, as data for your AI agent.",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "GPT-Ada",
+      "url": "https://producthunt.com/products/gpt-ada",
+      "description": "OpenAI's new frontier model for chips, code and robots",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-21T06:55:25-08:00",
+      "id": "ai-363e2b89288363fe",
+      "found_at": "2026-12-22T09:01:28.101939+00:00",
+      "last_seen_at": "2026-12-22T09:01:28.101939+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dasturlash va Kod",
+      "approved_at": "2026-12-22T09:01:28.101939+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "OpenAI's new frontier model for chips, code and robots",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Abralo",
+      "url": "https://producthunt.com/products/abralo",
+      "description": "Build a collaborative organization of AI agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-15T07:46:25-08:00",
+      "id": "ai-402de489cc1cb438",
+      "found_at": "2026-12-22T09:01:28.101939+00:00",
+      "last_seen_at": "2026-12-22T09:01:28.101939+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-22T09:01:28.101939+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Build a collaborative organization of AI agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "MotionUIKit",
+      "url": "https://producthunt.com/products/motionuikit",
+      "description": "The design engineer’s eye your AI agent never had",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-17T02:20:25-08:00",
+      "id": "ai-60b083d78b3bcb4c",
+      "found_at": "2026-12-22T09:01:28.101939+00:00",
+      "last_seen_at": "2026-12-22T09:01:28.101939+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dizayn va 3D",
+      "approved_at": "2026-12-22T09:01:28.101939+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "The design engineer’s eye your AI agent never had",
         "rule": "explicit-ai-function-v1"
       }
     }
