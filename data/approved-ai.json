@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-22T09:01:28.101939+00:00",
+  "updated_at": "2026-12-22T16:53:20.526597+00:00",
   "tools": [
     {
       "name": "doola MCP",
@@ -3062,6 +3062,27 @@
       }
     },
     {
+      "name": "Google Antigravity Mobile",
+      "url": "https://producthunt.com/products/google-antigravity",
+      "description": "Build, monitor and control AI agents from your phone",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-21T11:08:42-08:00",
+      "id": "ai-8ed83a493401688a",
+      "found_at": "2026-12-14T22:48:37.116885+00:00",
+      "last_seen_at": "2026-12-22T16:53:20.526597+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-22T16:53:20.526597+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Build, monitor and control AI agents from your phone",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
       "name": "Enio",
       "url": "https://producthunt.com/products/enio",
       "description": "A local AI agent that does things on your computer",
@@ -3596,7 +3617,7 @@
       "published_at": "2026-12-20T10:44:55-08:00",
       "id": "ai-1ffc8df40acbbb10",
       "found_at": "2026-12-18T12:54:27.744616+00:00",
-      "last_seen_at": "2026-12-22T09:01:28.101939+00:00",
+      "last_seen_at": "2026-12-22T16:53:20.526597+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dasturlash va Kod",
@@ -3953,7 +3974,7 @@
       "published_at": "2026-12-17T11:05:13-08:00",
       "id": "ai-a9bafe29957a64db",
       "found_at": "2026-12-21T09:08:20.154816+00:00",
-      "last_seen_at": "2026-12-22T09:01:28.101939+00:00",
+      "last_seen_at": "2026-12-22T16:53:20.526597+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dizayn va 3D",
@@ -3995,7 +4016,7 @@
       "published_at": "2026-12-21T13:04:54-08:00",
       "id": "ai-12325e23546f3c35",
       "found_at": "2026-12-22T09:01:28.101939+00:00",
-      "last_seen_at": "2026-12-22T09:01:28.101939+00:00",
+      "last_seen_at": "2026-12-22T16:53:20.526597+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -4016,7 +4037,7 @@
       "published_at": "2026-12-10T12:30:29-08:00",
       "id": "ai-2c7654c7e6f1d876",
       "found_at": "2026-12-22T09:01:28.101939+00:00",
-      "last_seen_at": "2026-12-22T09:01:28.101939+00:00",
+      "last_seen_at": "2026-12-22T16:53:20.526597+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -4037,7 +4058,7 @@
       "published_at": "2026-12-21T06:55:25-08:00",
       "id": "ai-363e2b89288363fe",
       "found_at": "2026-12-22T09:01:28.101939+00:00",
-      "last_seen_at": "2026-12-22T09:01:28.101939+00:00",
+      "last_seen_at": "2026-12-22T16:53:20.526597+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dasturlash va Kod",
@@ -4058,7 +4079,7 @@
       "published_at": "2026-12-15T07:46:25-08:00",
       "id": "ai-402de489cc1cb438",
       "found_at": "2026-12-22T09:01:28.101939+00:00",
-      "last_seen_at": "2026-12-22T09:01:28.101939+00:00",
+      "last_seen_at": "2026-12-22T16:53:20.526597+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -4079,7 +4100,7 @@
       "published_at": "2026-12-17T02:20:25-08:00",
       "id": "ai-60b083d78b3bcb4c",
       "found_at": "2026-12-22T09:01:28.101939+00:00",
-      "last_seen_at": "2026-12-22T09:01:28.101939+00:00",
+      "last_seen_at": "2026-12-22T16:53:20.526597+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Dizayn va 3D",
@@ -4087,6 +4108,48 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "The design engineer’s eye your AI agent never had",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Flytrap",
+      "url": "https://producthunt.com/products/flytrap-2",
+      "description": "The open-source firewall for AI hacking agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-21T03:48:01-08:00",
+      "id": "ai-bd29756a7e7f7f89",
+      "found_at": "2026-12-22T16:53:20.526597+00:00",
+      "last_seen_at": "2026-12-22T16:53:20.526597+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-22T16:53:20.526597+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "The open-source firewall for AI hacking agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "SoterAI",
+      "url": "https://producthunt.com/products/soterai",
+      "description": "Secure RAG, AI agents & workflows. Keep IDE secrets from AI",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-15T22:42:48-08:00",
+      "id": "ai-fa9a450e05bd9b48",
+      "found_at": "2026-12-22T16:53:20.526597+00:00",
+      "last_seen_at": "2026-12-22T16:53:20.526597+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dasturlash va Kod",
+      "approved_at": "2026-12-22T16:53:20.526597+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Secure RAG, AI agents & workflows. Keep IDE secrets from AI",
         "rule": "explicit-ai-function-v1"
       }
     }
