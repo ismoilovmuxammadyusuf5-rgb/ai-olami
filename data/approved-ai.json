@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T03:44:02.802917+00:00",
+  "updated_at": "2026-12-29T12:41:27.869534+00:00",
   "tools": [
     {
       "name": "doola MCP",
@@ -3524,23 +3524,23 @@
       }
     },
     {
-      "name": "Nemotron 3.5 Decision",
+      "name": "NVIDIA Open Computer Agent (NOCA)",
       "url": "https://producthunt.com/products/nvidia",
-      "description": "Intelligent Decision-Making for AI Agents",
+      "description": "Open-source AI agent for secure computer automation",
       "source": "Product Hunt",
       "source_url": "https://www.producthunt.com/feed",
       "categories": [],
-      "published_at": "2026-12-15T20:39:03-08:00",
+      "published_at": "2026-12-28T20:33:00-08:00",
       "id": "ai-b0a56545cf95fb7b",
       "found_at": "2026-12-16T18:58:28.015572+00:00",
-      "last_seen_at": "2026-12-18T05:30:23.265875+00:00",
+      "last_seen_at": "2026-12-29T12:41:27.869534+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
       "approved_at": "2026-12-16T18:58:28.015572+00:00",
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
-        "excerpt": "Intelligent Decision-Making for AI Agents",
+        "excerpt": "Open-source AI agent for secure computer automation",
         "rule": "explicit-ai-function-v1"
       }
     },
@@ -3856,27 +3856,6 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "The design system your AI agent writes, checks and runs",
-        "rule": "explicit-ai-function-v1"
-      }
-    },
-    {
-      "name": "Perplexity Search API",
-      "url": "https://producthunt.com/products/perplexity-ai",
-      "description": "Fast web search for AI agents, rebuilt on 100B+ documents",
-      "source": "Product Hunt",
-      "source_url": "https://www.producthunt.com/feed",
-      "categories": [],
-      "published_at": "2026-12-22T04:40:21-08:00",
-      "id": "ai-91d2a6233deb5598",
-      "found_at": "2026-12-19T14:15:42.797863+00:00",
-      "last_seen_at": "2026-12-27T01:37:48.148347+00:00",
-      "status": "approved",
-      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
-      "category": "Qidiruv va Tadqiqot",
-      "approved_at": "2026-12-23T17:27:29.163583+00:00",
-      "evidence": {
-        "source_url": "https://www.producthunt.com/feed",
-        "excerpt": "Fast web search for AI agents, rebuilt on 100B+ documents",
         "rule": "explicit-ai-function-v1"
       }
     },
@@ -4415,7 +4394,7 @@
       "published_at": "2026-12-26T00:17:42-08:00",
       "id": "ai-b10ec77f1f378fc4",
       "found_at": "2026-12-27T08:55:59.559368+00:00",
-      "last_seen_at": "2026-12-29T03:44:02.802917+00:00",
+      "last_seen_at": "2026-12-29T12:41:27.869534+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Ovoz va Musiqa",
@@ -4436,7 +4415,7 @@
       "published_at": "2026-12-27T04:51:26-08:00",
       "id": "ai-43597db428cb5212",
       "found_at": "2026-12-28T09:54:38.152993+00:00",
-      "last_seen_at": "2026-12-29T03:44:02.802917+00:00",
+      "last_seen_at": "2026-12-29T12:41:27.869534+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Rasm va San’at",
@@ -4457,7 +4436,7 @@
       "published_at": "2026-12-17T06:44:32-08:00",
       "id": "ai-72d74b0d10edb6d9",
       "found_at": "2026-12-28T09:54:38.152993+00:00",
-      "last_seen_at": "2026-12-29T03:44:02.802917+00:00",
+      "last_seen_at": "2026-12-29T12:41:27.869534+00:00",
       "status": "approved",
       "reason": "Manbada AI funksiyasi aniq tavsiflangan",
       "category": "Avtomatlashtirish",
@@ -4465,6 +4444,90 @@
       "evidence": {
         "source_url": "https://www.producthunt.com/feed",
         "excerpt": "Stress-test your store checkout with AI agents before launch",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "ClipStyles",
+      "url": "https://producthunt.com/products/clipstyles",
+      "description": "The video editor for Claude that makes finished reels",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-28T03:22:24-08:00",
+      "id": "ai-2cb55dd5d617fbbe",
+      "found_at": "2026-12-29T12:41:27.869534+00:00",
+      "last_seen_at": "2026-12-29T12:41:27.869534+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Video Generatsiya",
+      "approved_at": "2026-12-29T12:41:27.869534+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "The video editor for Claude that makes finished reels",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Roque",
+      "url": "https://producthunt.com/products/roque",
+      "description": "One workspace and shared memory for all your AI agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-11T14:21:39-08:00",
+      "id": "ai-53061beb04a203fc",
+      "found_at": "2026-12-29T12:41:27.869534+00:00",
+      "last_seen_at": "2026-12-29T12:41:27.869534+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-29T12:41:27.869534+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "One workspace and shared memory for all your AI agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Neuralis",
+      "url": "https://producthunt.com/products/neuralis",
+      "description": "Self-hosted AI operating system for your team and agents",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-11-17T06:25:32-08:00",
+      "id": "ai-53b531b58f1e60d2",
+      "found_at": "2026-12-29T12:41:27.869534+00:00",
+      "last_seen_at": "2026-12-29T12:41:27.869534+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Avtomatlashtirish",
+      "approved_at": "2026-12-29T12:41:27.869534+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Self-hosted AI operating system for your team and agents",
+        "rule": "explicit-ai-function-v1"
+      }
+    },
+    {
+      "name": "Latte",
+      "url": "https://producthunt.com/products/latte",
+      "description": "Queue up Claude Code, close your laptop, go to bed",
+      "source": "Product Hunt",
+      "source_url": "https://www.producthunt.com/feed",
+      "categories": [],
+      "published_at": "2026-12-28T06:51:36-08:00",
+      "id": "ai-98e1a09aa786c57c",
+      "found_at": "2026-12-29T12:41:27.869534+00:00",
+      "last_seen_at": "2026-12-29T12:41:27.869534+00:00",
+      "status": "approved",
+      "reason": "Manbada AI funksiyasi aniq tavsiflangan",
+      "category": "Dasturlash va Kod",
+      "approved_at": "2026-12-29T12:41:27.869534+00:00",
+      "evidence": {
+        "source_url": "https://www.producthunt.com/feed",
+        "excerpt": "Queue up Claude Code, close your laptop, go to bed",
         "rule": "explicit-ai-function-v1"
       }
     }
